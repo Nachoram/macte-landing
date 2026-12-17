@@ -1,0 +1,15 @@
+/* Macte · paleta y tipografía */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&display=swap');
+
+:root {
+  --macte-hueso: #F3F1EC;        /* fondo principal */
+  --macte-negro: #111113;        /* texto y logotipo */
+  --macte-bermellon: #E0432B;    /* solo la A del logo (sobre fondos claros) */
+  --macte-bermellon-claro: #FF6A4D; /* la A sobre fondos oscuros */
+  --macte-piedra: #E6E3DA;       /* superficies secundarias */
+  --macte-gris: #6B6A68;         /* descriptor y textos secundarios sobre claro */
+  --macte-gris-claro: #A5A3A0;   /* descriptor sobre oscuro */
+
+  --macte-font: 'Manrope', system-ui, sans-serif;
+  /* Pesos: 300 Light (titulares), 400 Regular (cuerpo), 600 SemiBold (títulos, botones, descriptor) */
+}

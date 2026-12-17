@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "Hueso",
+    "hex": "#F3F1EC",
+    "rgb": "rgb(243, 241, 236)",
+    "uso": "Fondo principal"
+  },
+  {
+    "nombre": "Negro",
+    "hex": "#111113",
+    "rgb": "rgb(17, 17, 19)",
+    "uso": "Texto y logotipo"
+  },
+  {
+    "nombre": "Bermellón",
+    "hex": "#E0432B",
+    "rgb": "rgb(224, 67, 43)",
+    "uso": "Solo la A del logo, sobre fondos claros"
+  },
+  {
+    "nombre": "Bermellón claro",
+    "hex": "#FF6A4D",
+    "rgb": "rgb(255, 106, 77)",
+    "uso": "La A sobre fondos oscuros"
+  },
+  {
+    "nombre": "Piedra",
+    "hex": "#E6E3DA",
+    "rgb": "rgb(230, 227, 218)",
+    "uso": "Superficies secundarias"
+  },
+  {
+    "nombre": "Gris",
+    "hex": "#6B6A68",
+    "rgb": "rgb(107, 106, 104)",
+    "uso": "Descriptor y texto secundario sobre claro"
+  },
+  {
+    "nombre": "Gris claro",
+    "hex": "#A5A3A0",
+    "rgb": "rgb(165, 163, 160)",
+    "uso": "Descriptor sobre oscuro"
+  }
+]

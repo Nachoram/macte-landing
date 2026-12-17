@@ -1,0 +1,336 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Capas.dc.html": {
+      "expand": "fill",
+      "h": 6830,
+      "is_interactive": true,
+      "page": "capas",
+      "title": "7 · Capas",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Corriente.dc.html": {
+      "expand": "fill",
+      "h": 6615,
+      "is_interactive": true,
+      "page": "corriente",
+      "title": "9 · Corriente",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "EnVivo.dc.html": {
+      "expand": "fill",
+      "h": 6973,
+      "is_interactive": true,
+      "page": "en-vivo",
+      "title": "14 · En vivo",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Escenario.dc.html": {
+      "expand": "fill",
+      "h": 5476,
+      "is_interactive": true,
+      "page": "escenario",
+      "title": "2 · Escenario",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Expediente.dc.html": {
+      "expand": "fill",
+      "h": 6888,
+      "is_interactive": true,
+      "page": "expediente",
+      "title": "23 · Expediente",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Horas.dc.html": {
+      "expand": "fill",
+      "h": 7213,
+      "is_interactive": true,
+      "page": "horas",
+      "title": "15 · Horas",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Laberinto.dc.html": {
+      "expand": "fill",
+      "h": 7300,
+      "is_interactive": true,
+      "page": "laberinto",
+      "title": "17 · Laberinto",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 6017,
+      "is_interactive": true,
+      "page": "cumbre",
+      "title": "1 · Cumbre",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Mosaico.dc.html": {
+      "expand": "fill",
+      "h": 6431,
+      "is_interactive": true,
+      "page": "mosaico",
+      "title": "5 · Mosaico",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Otrosi.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "page": "otrosi",
+      "title": "19 · Otrosí",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Peso.dc.html": {
+      "expand": "fill",
+      "h": 7181,
+      "is_interactive": true,
+      "page": "peso",
+      "title": "18 · Peso",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Piezas.dc.html": {
+      "expand": "fill",
+      "h": 6455,
+      "is_interactive": true,
+      "page": "piezas",
+      "title": "10 · Piezas",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Pliego.dc.html": {
+      "expand": "fill",
+      "h": 7058,
+      "is_interactive": true,
+      "page": "pliego",
+      "title": "8 · Pliego",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "PliegoDia.dc.html": {
+      "expand": "fill",
+      "h": 6604,
+      "is_interactive": true,
+      "page": "pliego-de-dia",
+      "title": "11 · Pliego de día",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "PrimeraLuz.dc.html": {
+      "expand": "fill",
+      "h": 6586,
+      "is_interactive": true,
+      "page": "primera-luz",
+      "title": "6 · Primera luz",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Reparo.dc.html": {
+      "expand": "fill",
+      "h": 6686,
+      "is_interactive": true,
+      "page": "reparo",
+      "title": "21 · Reparo",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Respaldo.dc.html": {
+      "expand": "fill",
+      "h": 6593,
+      "is_interactive": true,
+      "page": "respaldo",
+      "title": "20 · Respaldo",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Semana.dc.html": {
+      "expand": "fill",
+      "h": 7452,
+      "is_interactive": true,
+      "page": "semana",
+      "title": "22 · Semana",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Subrayado.dc.html": {
+      "expand": "fill",
+      "h": 6957,
+      "is_interactive": true,
+      "page": "subrayado",
+      "title": "12 · Subrayado",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Trama.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "page": "trama",
+      "title": "16 · Trama",
+      "w": 8000,
+      "x": -6026,
+      "y": -4856
+    },
+    "Vidrio.dc.html": {
+      "expand": "fill",
+      "h": 6730,
+      "is_interactive": true,
+      "page": "vidrio",
+      "title": "13 · Vidrio",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-17T17:04:59.776Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Main.dc.html",
+    "view": "focused"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "Escenario.dc.html",
+    "Mosaico.dc.html",
+    "PrimeraLuz.dc.html",
+    "Capas.dc.html",
+    "Pliego.dc.html",
+    "Corriente.dc.html",
+    "Piezas.dc.html",
+    "PliegoDia.dc.html",
+    "Subrayado.dc.html",
+    "Vidrio.dc.html",
+    "EnVivo.dc.html",
+    "Horas.dc.html",
+    "Laberinto.dc.html",
+    "Peso.dc.html",
+    "Otrosi.dc.html",
+    "Respaldo.dc.html",
+    "Reparo.dc.html",
+    "Semana.dc.html",
+    "Expediente.dc.html",
+    "Trama.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "cumbre",
+      "name": "1 · Cumbre"
+    },
+    {
+      "id": "escenario",
+      "name": "2 · Escenario"
+    },
+    {
+      "id": "mosaico",
+      "name": "5 · Mosaico"
+    },
+    {
+      "id": "primera-luz",
+      "name": "6 · Primera luz"
+    },
+    {
+      "id": "capas",
+      "name": "7 · Capas"
+    },
+    {
+      "id": "pliego",
+      "name": "8 · Pliego"
+    },
+    {
+      "id": "corriente",
+      "name": "9 · Corriente"
+    },
+    {
+      "id": "piezas",
+      "name": "10 · Piezas"
+    },
+    {
+      "id": "pliego-de-dia",
+      "name": "11 · Pliego de día"
+    },
+    {
+      "id": "subrayado",
+      "name": "12 · Subrayado"
+    },
+    {
+      "id": "vidrio",
+      "name": "13 · Vidrio"
+    },
+    {
+      "id": "en-vivo",
+      "name": "14 · En vivo"
+    },
+    {
+      "id": "horas",
+      "name": "15 · Horas"
+    },
+    {
+      "id": "trama",
+      "name": "16 · Trama"
+    },
+    {
+      "id": "laberinto",
+      "name": "17 · Laberinto"
+    },
+    {
+      "id": "peso",
+      "name": "18 · Peso"
+    },
+    {
+      "id": "otrosi",
+      "name": "19 · Otrosí"
+    },
+    {
+      "id": "respaldo",
+      "name": "20 · Respaldo"
+    },
+    {
+      "id": "reparo",
+      "name": "21 · Reparo"
+    },
+    {
+      "id": "semana",
+      "name": "22 · Semana"
+    },
+    {
+      "id": "expediente",
+      "name": "23 · Expediente"
+    }
+  ],
+  "title": "Macte: propuestas de landing"
+}
