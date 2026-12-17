@@ -4,7 +4,9 @@ Propuestas de página de inicio para Macte y sus recursos de marca. Va en un rep
 
 ## Para verlas
 
-Descarga el repositorio y abre `index.html` en el navegador. Desde ahí llegas a los dos visores:
+En línea: https://nachoram.github.io/macte-landing/
+
+O descarga el repositorio y abre `index.html` en el navegador. Desde ahí llegas a los dos visores:
 
 - `propuestas/visor/index.html`: las 21 propuestas, en tamaño de escritorio o de celular.
 - `inmersivas/index.html`: las 5 propuestas inmersivas (3D y WebGL).
