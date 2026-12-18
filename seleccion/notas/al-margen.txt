@@ -1,0 +1,8 @@
+Rescatada · 2D · «Tú marcas lo que importa. Lo que se repite, lo programamos.»
+
+Qué cambió:
+- El visitante marca frases de nuestro texto y al margen ve qué haríamos con ellas («Se repite → lo programamos»).
+- La mesa de agentes ahora tiene Probar y Corregir: Corregir repite la corrección.
+- En la Ley 20.009, el escrito se arma solo al lado.
+
+Por revisar: los tres agentes siguen dibujados como A.

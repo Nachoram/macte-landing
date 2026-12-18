@@ -1,0 +1,8 @@
+Rescatada · 2D · «Ordena. Automatiza. Crece.»
+
+Qué cambió:
+- La portada de Escenario queda intacta («al borde de la perfección»).
+- La A se forma una sola vez, en la portada; antes eran tres.
+- «Crece» ahora son hojas ordenadas.
+- Los casos se leen como «apps que ya tenemos».
+- El cierre son los relojes de Horas: «Tus horas, de vuelta». Arrancan desordenados, se sincronizan y retroceden tres horas.
