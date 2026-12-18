@@ -1,0 +1,8 @@
+Rescatada · 2D · «Entra disperso. Sale listo para revisar.»
+
+Qué cambió:
+- «Partimos de cómo ya trabaja tu equipo» ahora ordena: entra la mezcla y salen procesos terminados.
+- Títulos en tres tiempos: busca dónde falta, lo pide, lo automatiza.
+- El laberinto respeta sus paredes, se resuelve solo y con calma, y la A queda más oculta.
+
+Por revisar: en la grilla hexagonal, las piernas de la A salen escalonadas.

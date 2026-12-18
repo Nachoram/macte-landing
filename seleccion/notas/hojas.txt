@@ -1,0 +1,9 @@
+Rescatada · 3D · «Cada semana llegan cientos de papeles.»
+
+Qué cambió:
+- Tarjetas claras de papel, sin velo («tan claras»).
+- Más presencia: hojas impresas que se curvan, sombras reales en el suelo y una A monolítica.
+- La cámara da casi una vuelta a la A y llega de frente justo antes de la solución.
+- Las pilas son orgánicas, sin filas.
+- Three.js va local.
+- Hay niveles para equipos de gama baja y una versión quieta si no hay WebGL.

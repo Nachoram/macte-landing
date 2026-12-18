@@ -8,6 +8,7 @@ En línea: https://nachoram.github.io/macte-landing/
 
 O descarga el repositorio y abre `index.html` en el navegador. Desde ahí llegas a los dos visores:
 
+- `seleccion/index.html`: las 13 propuestas de la segunda vuelta tras la reunión del 17 de diciembre de 2026: cuatro rescatadas y pulidas, y nueve nuevas (dos en 3D).
 - `propuestas/visor/index.html`: las 21 propuestas, en tamaño de escritorio o de celular.
 - `inmersivas/index.html`: las 5 propuestas inmersivas (3D y WebGL).
 
@@ -17,6 +18,7 @@ Funcionan sin servidor. Con internet cargan la fuente Manrope; las inmersivas 1 
 
 | Carpeta | Qué tiene |
 |---|---|
+| [`seleccion/`](seleccion/) | 13 propuestas de la segunda vuelta tras la reunión del 17 de diciembre, con las reglas de marca que se acordaron. Su README explica la idea de cada una. |
 | [`propuestas/`](propuestas/) | Las 21 propuestas: código fuente, visor, imágenes, archivos del canvas y los scripts que dibujaron las imágenes. Su README explica cómo editarlas y volver a generarlas. |
 | [`inmersivas/`](inmersivas/) | 5 propuestas autocontenidas, un HTML cada una: Monolito, Ciudad, Tinta, Producto y Lupa. |
 | [`marca/`](marca/) | Kit de marca: logo, ícono, favicons e imágenes para redes, colores, tipografías y el manual de marca en PDF. |

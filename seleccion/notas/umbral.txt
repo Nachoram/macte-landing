@@ -1,0 +1,7 @@
+Nueva · 3D · «Del otro lado, el trabajo está en orden.»
+
+Las imágenes de Primera luz, en vivo: la A como puerta de luz en una sala oscura. Al bajar, la cámara la cruza; del otro lado, el trabajo está apilado y en orden.
+
+Ordena, automatiza y crece llevan la luz de izquierda, centro y derecha. Se renderiza con raymarching en WebGL puro, con sombras blandas y reflejo.
+
+Por revisar: el reflejo bermellón en el suelo y el rendimiento en equipos lentos.
