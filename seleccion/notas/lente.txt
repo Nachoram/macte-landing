@@ -1,4 +1,4 @@
-Nueva · 2D · «Cada dato, con su fuente.»
+Material gráfico · 2D · «Cada dato, con su fuente.»
 
 La lupa de la propuesta Lupa, convertida en instrumento. Bajo el lente, la resolución se vuelve datos, y el panel «Datos encontrados» indica la página y la línea de cada uno.
 

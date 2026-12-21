@@ -1,4 +1,4 @@
-Rescatada · 2D · «Entra disperso. Sale listo para revisar.»
+Material gráfico · 2D · «Entra disperso. Sale listo para revisar.»
 
 Qué cambió:
 - «Partimos de cómo ya trabaja tu equipo» ahora ordena: entra la mezcla y salen procesos terminados.

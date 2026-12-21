@@ -1,157 +1,300 @@
 {
   "v": 3,
-  "createdOnFiles": {
-    "v": 1,
-    "at": "2026-12-18T14:06:48Z"
-  },
-  "title": "Macte · Landing, segunda selección",
-  "launch": {
-    "view": "canvas",
-    "page": "portada"
-  },
-  "pages": [
-    {
-      "id": "portada",
-      "name": "Portada"
-    },
-    {
-      "id": "telon",
-      "name": "1 · Telón"
-    },
-    {
-      "id": "prisma",
-      "name": "2 · Prisma"
-    },
-    {
-      "id": "al-margen",
-      "name": "3 · Al margen"
-    },
-    {
-      "id": "hojas",
-      "name": "4 · Hojas (3D)"
-    },
-    {
-      "id": "trazo",
-      "name": "5 · Trazo"
-    },
-    {
-      "id": "cotas",
-      "name": "6 · Cotas"
-    },
-    {
-      "id": "lente",
-      "name": "7 · Lente"
-    },
-    {
-      "id": "armado",
-      "name": "8 · Armado"
-    },
-    {
-      "id": "manifiesto",
-      "name": "9 · Manifiesto"
-    },
-    {
-      "id": "punto",
-      "name": "10 · Punto"
-    },
-    {
-      "id": "corte",
-      "name": "11 · Corte"
-    },
-    {
-      "id": "taller",
-      "name": "12 · Taller (3D)"
-    },
-    {
-      "id": "umbral",
-      "name": "13 · Umbral (3D)"
-    }
-  ],
+  "attachments": {},
   "boards": {
     "Main.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 4045,
+      "h": 7007,
       "title": "Portada",
       "page": "portada",
       "expand": "fill",
       "is_interactive": true
     },
-    "Telon.dc.html": {
+    "Hilo.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 5093,
-      "title": "1 · Telón · escritorio",
-      "page": "telon",
+      "h": 5596,
+      "title": "1 · Hilo · escritorio",
+      "page": "hilo",
       "expand": "fill",
       "is_interactive": true
     },
-    "Telon-movil.dc.html": {
+    "Hilo-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 6215,
-      "title": "1 · Telón · celular",
-      "page": "telon",
+      "h": 5402,
+      "title": "1 · Hilo · celular",
+      "page": "hilo",
       "is_interactive": true
     },
-    "Prisma.dc.html": {
+    "Horizonte.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
+      "h": 6393,
+      "title": "2 · Horizonte · escritorio",
+      "page": "horizonte",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Horizonte-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6736,
+      "title": "2 · Horizonte · celular",
+      "page": "horizonte",
+      "is_interactive": true
+    },
+    "Pliegue.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5660,
+      "title": "3 · Pliegue · escritorio",
+      "page": "pliegue",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Pliegue-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7159,
+      "title": "3 · Pliegue · celular",
+      "page": "pliegue",
+      "is_interactive": true
+    },
+    "Cauce.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5402,
+      "title": "4 · Cauce · escritorio",
+      "page": "cauce",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Cauce-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
       "h": 5167,
-      "title": "2 · Prisma · escritorio",
-      "page": "prisma",
-      "expand": "fill",
+      "title": "4 · Cauce · celular",
+      "page": "cauce",
       "is_interactive": true
     },
-    "Prisma-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 6133,
-      "title": "2 · Prisma · celular",
-      "page": "prisma",
-      "is_interactive": true
-    },
-    "AlMargen.dc.html": {
+    "Pluma.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 6801,
-      "title": "3 · Al margen · escritorio",
-      "page": "al-margen",
+      "h": 6191,
+      "title": "5 · Pluma · escritorio",
+      "page": "pluma",
       "expand": "fill",
       "is_interactive": true
     },
-    "AlMargen-movil.dc.html": {
+    "Pluma-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 7792,
-      "title": "3 · Al margen · celular",
-      "page": "al-margen",
+      "h": 6667,
+      "title": "5 · Pluma · celular",
+      "page": "pluma",
       "is_interactive": true
     },
-    "Hojas.dc.html": {
+    "Renglon.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 2854,
-      "title": "4 · Hojas · escritorio",
-      "page": "hojas",
+      "h": 6748,
+      "title": "6 · Renglón · escritorio",
+      "page": "renglon",
       "expand": "fill",
       "is_interactive": true
     },
-    "Hojas-movil.dc.html": {
+    "Renglon-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 3956,
-      "title": "4 · Hojas · celular",
-      "page": "hojas",
+      "h": 6038,
+      "title": "6 · Renglón · celular",
+      "page": "renglon",
+      "is_interactive": true
+    },
+    "Cuerda.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7970,
+      "title": "7 · Cuerda · escritorio",
+      "page": "cuerda",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Cuerda-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6598,
+      "title": "7 · Cuerda · celular",
+      "page": "cuerda",
+      "is_interactive": true
+    },
+    "Relieve.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6462,
+      "title": "8 · Relieve · escritorio",
+      "page": "relieve",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Relieve-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6964,
+      "title": "8 · Relieve · celular",
+      "page": "relieve",
+      "is_interactive": true
+    },
+    "Molde.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7306,
+      "title": "9 · Molde · escritorio",
+      "page": "molde",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Molde-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7993,
+      "title": "9 · Molde · celular",
+      "page": "molde",
+      "is_interactive": true
+    },
+    "Fiel.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7907,
+      "title": "10 · Fiel · escritorio",
+      "page": "fiel",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Fiel-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7735,
+      "title": "10 · Fiel · celular",
+      "page": "fiel",
+      "is_interactive": true
+    },
+    "Sello.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7898,
+      "title": "11 · Sello · escritorio",
+      "page": "sello",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Sello-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7165,
+      "title": "11 · Sello · celular",
+      "page": "sello",
+      "is_interactive": true
+    },
+    "Nudo.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7932,
+      "title": "12 · Nudo · escritorio",
+      "page": "nudo",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Nudo-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7602,
+      "title": "12 · Nudo · celular",
+      "page": "nudo",
+      "is_interactive": true
+    },
+    "Signo.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7821,
+      "title": "13 · Signo · escritorio",
+      "page": "signo",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Signo-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7812,
+      "title": "13 · Signo · celular",
+      "page": "signo",
+      "is_interactive": true
+    },
+    "Mesa.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7281,
+      "title": "14 · Mesa · escritorio",
+      "page": "mesa",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Mesa-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7810,
+      "title": "14 · Mesa · celular",
+      "page": "mesa",
+      "is_interactive": true
+    },
+    "Capas.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7986,
+      "title": "15 · Capas · escritorio",
+      "page": "capas",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Capas-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7664,
+      "title": "15 · Capas · celular",
+      "page": "capas",
       "is_interactive": true
     },
     "Trazo.dc.html": {
@@ -159,7 +302,7 @@
       "y": 0,
       "w": 1440,
       "h": 5138,
-      "title": "5 · Trazo · escritorio",
+      "title": "Origen · Trazo · escritorio",
       "page": "trazo",
       "expand": "fill",
       "is_interactive": true
@@ -169,8 +312,84 @@
       "y": 0,
       "w": 390,
       "h": 6831,
-      "title": "5 · Trazo · celular",
+      "title": "Origen · Trazo · celular",
       "page": "trazo",
+      "is_interactive": true
+    },
+    "Telon.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5159,
+      "title": "Material · Telón · escritorio",
+      "page": "telon",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Telon-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6415,
+      "title": "Material · Telón · celular",
+      "page": "telon",
+      "is_interactive": true
+    },
+    "Prisma.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5167,
+      "title": "Material · Prisma · escritorio",
+      "page": "prisma",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Prisma-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6133,
+      "title": "Material · Prisma · celular",
+      "page": "prisma",
+      "is_interactive": true
+    },
+    "AlMargen.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6801,
+      "title": "Material · Al margen · escritorio",
+      "page": "al-margen",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AlMargen-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7792,
+      "title": "Material · Al margen · celular",
+      "page": "al-margen",
+      "is_interactive": true
+    },
+    "Hojas.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2854,
+      "title": "Material · Hojas (3D) · escritorio",
+      "page": "hojas",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Hojas-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 3956,
+      "title": "Material · Hojas (3D) · celular",
+      "page": "hojas",
       "is_interactive": true
     },
     "Cotas.dc.html": {
@@ -178,7 +397,7 @@
       "y": 0,
       "w": 1440,
       "h": 4648,
-      "title": "6 · Cotas · escritorio",
+      "title": "Material · Cotas · escritorio",
       "page": "cotas",
       "expand": "fill",
       "is_interactive": true
@@ -188,7 +407,7 @@
       "y": 0,
       "w": 390,
       "h": 7377,
-      "title": "6 · Cotas · celular",
+      "title": "Material · Cotas · celular",
       "page": "cotas",
       "is_interactive": true
     },
@@ -197,7 +416,7 @@
       "y": 0,
       "w": 1440,
       "h": 5350,
-      "title": "7 · Lente · escritorio",
+      "title": "Material · Lente · escritorio",
       "page": "lente",
       "expand": "fill",
       "is_interactive": true
@@ -206,8 +425,8 @@
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 8548,
-      "title": "7 · Lente · celular",
+      "h": 8000,
+      "title": "Material · Lente · celular",
       "page": "lente",
       "is_interactive": true
     },
@@ -216,7 +435,7 @@
       "y": 0,
       "w": 1440,
       "h": 5139,
-      "title": "8 · Armado · escritorio",
+      "title": "Material · Armado · escritorio",
       "page": "armado",
       "expand": "fill",
       "is_interactive": true
@@ -226,7 +445,7 @@
       "y": 0,
       "w": 390,
       "h": 7829,
-      "title": "8 · Armado · celular",
+      "title": "Material · Armado · celular",
       "page": "armado",
       "is_interactive": true
     },
@@ -235,7 +454,7 @@
       "y": 0,
       "w": 1440,
       "h": 6510,
-      "title": "9 · Manifiesto · escritorio",
+      "title": "Material · Manifiesto · escritorio",
       "page": "manifiesto",
       "expand": "fill",
       "is_interactive": true
@@ -245,7 +464,7 @@
       "y": 0,
       "w": 390,
       "h": 5859,
-      "title": "9 · Manifiesto · celular",
+      "title": "Material · Manifiesto · celular",
       "page": "manifiesto",
       "is_interactive": true
     },
@@ -254,7 +473,7 @@
       "y": 0,
       "w": 1440,
       "h": 5738,
-      "title": "10 · Punto · escritorio",
+      "title": "Material · Punto · escritorio",
       "page": "punto",
       "expand": "fill",
       "is_interactive": true
@@ -264,7 +483,7 @@
       "y": 0,
       "w": 390,
       "h": 6805,
-      "title": "10 · Punto · celular",
+      "title": "Material · Punto · celular",
       "page": "punto",
       "is_interactive": true
     },
@@ -273,7 +492,7 @@
       "y": 0,
       "w": 1440,
       "h": 5832,
-      "title": "11 · Corte · escritorio",
+      "title": "Material · Corte · escritorio",
       "page": "corte",
       "expand": "fill",
       "is_interactive": true
@@ -282,8 +501,8 @@
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 8512,
-      "title": "11 · Corte · celular",
+      "h": 8000,
+      "title": "Material · Corte · celular",
       "page": "corte",
       "is_interactive": true
     },
@@ -292,7 +511,7 @@
       "y": 0,
       "w": 1440,
       "h": 5211,
-      "title": "12 · Taller · escritorio",
+      "title": "Material · Taller (3D) · escritorio",
       "page": "taller",
       "expand": "fill",
       "is_interactive": true
@@ -302,7 +521,7 @@
       "y": 0,
       "w": 390,
       "h": 6001,
-      "title": "12 · Taller · celular",
+      "title": "Material · Taller (3D) · celular",
       "page": "taller",
       "is_interactive": true
     },
@@ -311,7 +530,7 @@
       "y": 0,
       "w": 1440,
       "h": 4910,
-      "title": "13 · Umbral · escritorio",
+      "title": "Material · Umbral (3D) · escritorio",
       "page": "umbral",
       "expand": "fill",
       "is_interactive": true
@@ -321,13 +540,599 @@
       "y": 0,
       "w": 390,
       "h": 5662,
-      "title": "13 · Umbral · celular",
+      "title": "Material · Umbral (3D) · celular",
       "page": "umbral",
       "is_interactive": true
     }
   },
+  "createdOnFiles": {
+    "at": "2026-12-18T14:06:48Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas",
+    "page": "portada"
+  },
+  "noteOrder": [
+    "t_telon",
+    "n_telon",
+    "t_prisma",
+    "n_prisma",
+    "t_al-margen",
+    "n_al-margen",
+    "t_hojas",
+    "n_hojas",
+    "t_trazo",
+    "n_trazo",
+    "t_cotas",
+    "n_cotas",
+    "t_lente",
+    "n_lente",
+    "t_armado",
+    "n_armado",
+    "t_manifiesto",
+    "n_manifiesto",
+    "t_punto",
+    "n_punto",
+    "t_corte",
+    "n_corte",
+    "t_taller",
+    "n_taller",
+    "t_umbral",
+    "n_umbral",
+    "shape-w44yag",
+    "t_hilo",
+    "n_hilo",
+    "t_horizonte",
+    "n_horizonte",
+    "t_pliegue",
+    "n_pliegue",
+    "t_cauce",
+    "n_cauce",
+    "t_pluma",
+    "n_pluma",
+    "t_renglon",
+    "n_renglon",
+    "t_cuerda",
+    "n_cuerda",
+    "t_relieve",
+    "n_relieve",
+    "t_molde",
+    "n_molde",
+    "t_fiel",
+    "n_fiel",
+    "t_sello",
+    "n_sello",
+    "t_nudo",
+    "n_nudo",
+    "t_signo",
+    "n_signo",
+    "t_mesa",
+    "n_mesa",
+    "t_capas",
+    "n_capas"
+  ],
+  "notes": {
+    "n_al-margen": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Tú marcas lo que importa. Lo que se repite, lo programamos.»\n\nQué cambió:\n- El visitante marca frases de nuestro texto y al margen ve qué haríamos con ellas («Se repite → lo programamos»).\n- La mesa de agentes ahora tiene Probar y Corregir: Corregir repite la corrección.\n- En la Ley 20.009, el escrito se arma solo al lado.\n\nPor revisar: los tres agentes siguen dibujados como A.",
+      "size": "m",
+      "fill": "gray",
+      "page": "al-margen"
+    },
+    "n_armado": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Tú dices qué se repite. Nosotros lo construimos.»\n\nEl visitante marca las tareas que se repiten en su equipo y ve armarse el sistema que le construiríamos: módulos, núcleo, Revisa y Decide el abogado.\n\nLos casos son dos «sistemas ya construidos». En el contacto, los enlaces llevan las tareas marcadas.\n\nPor revisar: a qué módulo va cada tarea.",
+      "size": "m",
+      "fill": "gray",
+      "page": "armado"
+    },
+    "n_corte": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Lo mismo, en orden.»\n\nAntes y después, separados por un corte con el ángulo exacto del trazo izquierdo de la A. «Hoy» sobre negro, «Con tu sistema» sobre hueso, en una tabla con la fuente de cada dato. El corte se arrastra.\n\nEn el cierre sube el segundo trazo y forma la A, junto a «Como se pide.» en diagonal.\n\nPor revisar: que un abogado valide el vencimiento de ejemplo.",
+      "size": "m",
+      "fill": "gray",
+      "page": "corte"
+    },
+    "n_cotas": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Medimos antes de construir.»\n\n«A la medida», al pie de la letra: la página es un juego de láminas de plano. Las cotas miden con palabras («Lo que se repite», «Lo que decide el abogado»).\n\nLa A aparece una sola vez, como flecha del norte. «Decide el abogado» es la casilla «Firma del responsable» del cajetín. El cierre es una lámina en blanco: «Pide tu levantamiento».",
+      "size": "m",
+      "fill": "gray",
+      "page": "cotas"
+    },
+    "n_hojas": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 3D · «Cada semana llegan cientos de papeles.»\n\nQué cambió:\n- Tarjetas claras de papel, sin velo («tan claras»).\n- Más presencia: hojas impresas que se curvan, sombras reales en el suelo y una A monolítica.\n- La cámara da casi una vuelta a la A y llega de frente justo antes de la solución.\n- Las pilas son orgánicas, sin filas.\n- Three.js va local.\n- Hay niveles para equipos de gama baja y una versión quieta si no hay WebGL.",
+      "size": "m",
+      "fill": "gray",
+      "page": "hojas"
+    },
+    "n_lente": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Cada dato, con su fuente.»\n\nLa lupa de la propuesta Lupa, convertida en instrumento. Bajo el lente, la resolución se vuelve datos, y el panel «Datos encontrados» indica la página y la línea de cada uno.\n\nSe presenta como algo que construimos para un equipo de litigación, no como un producto.\n\nPor revisar: «dentro de quinto día» aparece como «5 días».",
+      "size": "m",
+      "fill": "gray",
+      "page": "lente"
+    },
+    "n_manifiesto": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Lo mecánico, resuelto. El criterio, tuyo.»\n\nLa sobriedad de un estudio de marca: una afirmación por panel, alternando negro y hueso, con un índice del 01 al 06.\n\nLa A aparece una sola vez: gigante, quieta y recortada contra el primer panel.\n\nLos casos se muestran como trabajos de estudio: dos piezas grandes en SVG con su leyenda.\n\nEn movimiento solo suben las palabras de cada titular.",
+      "size": "m",
+      "fill": "gray",
+      "page": "manifiesto"
+    },
+    "n_prisma": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Entra disperso. Sale listo para revisar.»\n\nQué cambió:\n- «Partimos de cómo ya trabaja tu equipo» ahora ordena: entra la mezcla y salen procesos terminados.\n- Títulos en tres tiempos: busca dónde falta, lo pide, lo automatiza.\n- El laberinto respeta sus paredes, se resuelve solo y con calma, y la A queda más oculta.\n\nPor revisar: en la grilla hexagonal, las piernas de la A salen escalonadas.",
+      "size": "m",
+      "fill": "gray",
+      "page": "prisma"
+    },
+    "n_punto": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Punto por punto.»\n\nCada punto es un trámite. Retoma el «Ordena» de Trama sin su vértigo: los puntos derivan, se agrupan, cruzan la A y se asientan en una cúpula que crece. Un ciclo de unos 14 segundos.\n\nCada sección usa los puntos de otra manera: una retícula, una ruta, la cadena de títulos con el punto que faltaba y el umbral de revisión del abogado.",
+      "size": "m",
+      "fill": "gray",
+      "page": "punto"
+    },
+    "n_taller": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 3D · «Cada pieza, en su lugar.»\n\nEl software a la medida contado como oficio: una maqueta clara, con luz de día, y una sola A bermellón. Las piezas sueltas se agrupan por material, un carro recorre un riel en bucle y la obra se arma, escalonada y asimétrica. La cámara da una vuelta alrededor de la A.\n\nLos casos son axonometrías de línea fina.\n\nPor revisar: en dos transiciones la A pasa un instante de canto.",
+      "size": "m",
+      "fill": "gray",
+      "page": "taller"
+    },
+    "n_telon": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 2D · «Ordena. Automatiza. Crece.»\n\nQué cambió:\n- La portada de Escenario queda intacta («al borde de la perfección»).\n- La A se forma una sola vez, en la portada; antes eran tres.\n- Etapas: ya no son tres viñetas fijas. Una sola línea de trabajo, animada, cruza las tres columnas (01, 02, 03, con filetes). Ordena: los trazos sueltos se acomodan renglón a renglón en un documento. Automatiza: el agente lo lee de arriba abajo y los mismos trazos se rehacen en limpio, ya como hoja. Crece: las hojas se apilan en columnas que suben como un gráfico, cada una con su visto bueno, y la tanda se envía.\n- Los casos se leen como «apps que ya tenemos».\n- El cierre son los relojes de Horas: «Tus horas, de vuelta». Arrancan desordenados, se sincronizan y retroceden tres horas.",
+      "size": "m",
+      "fill": "gray",
+      "page": "telon"
+    },
+    "n_trazo": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "El origen · 2D · «Del enredo, una línea.»\n\nUn solo trazo recorre la página. Empieza como un ovillo junto al titular y se desenreda al bajar. En el camino dibuja la pila de papeles, la resma ordenada, el ciclo, el perfil que sube, la casa con su carpeta, las hojas idénticas y la firma del abogado. Cierra trazando el contorno exacto de la A, que se rellena en bermellón.\n\nEs la tendencia del «trabajo a trazo».",
+      "size": "m",
+      "fill": "gray",
+      "page": "trazo"
+    },
+    "n_umbral": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Material gráfico · 3D · «Del otro lado, el trabajo está en orden.»\n\nLas imágenes de Primera luz, en vivo: la A como puerta de luz en una sala oscura. Al bajar, la cámara la cruza; del otro lado, el trabajo está apilado y en orden.\n\nOrdena, automatiza y crece llevan la luz de izquierda, centro y derecha. Se renderiza con raymarching en WebGL puro, con sombras blandas y reflejo.\n\nPor revisar: el reflejo bermellón en el suelo y el rendimiento en equipos lentos.",
+      "size": "m",
+      "fill": "gray",
+      "page": "umbral"
+    },
+    "shape-w44yag": {
+      "h": 120,
+      "kind": "rect",
+      "page": "telon",
+      "w": 120,
+      "x": 2583,
+      "y": 3667
+    },
+    "t_al-margen": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Al margen",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "al-margen"
+    },
+    "t_armado": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Armado",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "armado"
+    },
+    "t_corte": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Corte",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "corte"
+    },
+    "t_cotas": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Cotas",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "cotas"
+    },
+    "t_hojas": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Hojas (3D)",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "hojas"
+    },
+    "t_lente": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Lente",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "lente"
+    },
+    "t_manifiesto": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Manifiesto",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "manifiesto"
+    },
+    "t_prisma": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Prisma",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "prisma"
+    },
+    "t_punto": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Punto",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "punto"
+    },
+    "t_taller": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Taller (3D)",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "taller"
+    },
+    "t_telon": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Telón",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "telon"
+    },
+    "t_trazo": {
+      "x": 0,
+      "y": -320,
+      "text": "Origen · Trazo",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "trazo"
+    },
+    "t_umbral": {
+      "x": 0,
+      "y": -320,
+      "text": "Material · Umbral (3D)",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "umbral"
+    },
+    "t_hilo": {
+      "x": 0,
+      "y": -320,
+      "text": "1 · Hilo",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "hilo"
+    },
+    "n_hilo": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Sigue el hilo.»\n\nLa más simple: sin dibujos. La letra es la imagen y un hilo bermellón la recorre.\n\n- Portada: el hilo entra suelto, da una vuelta y subraya «hilo».\n- Problema: se enreda bajo «cientos». Solución: una sola recta bajo «ordena».\n- Etapas: va y vuelve, renglón a renglón, y separa Ordena, Automatiza y Crece.\n- Casos: baja entre los dos.\n- Decide: rodea «abogado», como quien marca lo importante.\n- Cierre: subraya «repite» y sube a dibujar la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "hilo"
+    },
+    "t_horizonte": {
+      "x": 0,
+      "y": -320,
+      "text": "2 · Horizonte",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "horizonte"
+    },
+    "n_horizonte": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Del ruido a la calma.»\n\nLa línea nunca deja de ser horizontal: cruza la pantalla de borde a borde en cada sección. Todo va centrado.\n\n- Portada: ruido a la izquierda, calma a la derecha. Al bajar, la calma avanza.\n- Problema: se levantan hojas, todas distintas. Solución: las mismas, parejas.\n- Etapas: el pulso se ordena, se repite igual y crece sin cambiar de ritmo.\n- Títulos: a la cadena le falta una pieza y se completa, en bermellón. Fraude: muchas causas iguales.\n- Decide: sobre la línea en calma, una firma.\n- Cierre: la A se levanta del horizonte.",
+      "size": "m",
+      "fill": "orange",
+      "page": "horizonte"
+    },
+    "t_pliegue": {
+      "x": 0,
+      "y": -320,
+      "text": "3 · Pliegue",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "pliegue"
+    },
+    "n_pliegue": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «De una hoja, un sistema.»\n\nLa línea dibuja papel, y el papel se pliega mientras se lee. Es la que más se parece al trabajo de un estudio.\n\n- Portada: una hoja escrita empieza a doblarse.\n- Problema: las hojas caen y se amontonan. Solución: una hoja se pliega en bandeja y las recibe.\n- Etapas: la resma se empareja, el mismo pliegue se repite, el pliegue crece.\n- Títulos: la carpeta que recibe la hoja que faltaba. Fraude: un fuelle de caras iguales.\n- Decide: la firma sobre la hoja.\n- Cierre: la hoja doblada gira hasta quedar de frente y es la A, con su ángulo exacto.\n\nSon polígonos proyectados a mano: no usa librería 3D.",
+      "size": "m",
+      "fill": "orange",
+      "page": "pliegue"
+    },
+    "t_cauce": {
+      "x": 0,
+      "y": -320,
+      "text": "4 · Cauce",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "cauce"
+    },
+    "n_cauce": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Todo encuentra su cauce.»\n\nLa versión de noche. El título juega con «cauce procesal».\n\n- Portada y problema: las líneas llegan de todos lados y se cruzan.\n- Solución: bajan juntas, parejas, al lado del texto.\n- Etapas: se abren en tres. Ordena llega enredada y sale derecha; Automatiza va pareja; Crece se abre.\n- Casos: dos cauces. En títulos, el tramo que faltaba va en bermellón.\n- Decide: queda una sola línea.\n- Cierre: esa línea se abre en los dos lados de la A.\n\nLas líneas están quietas; solo bajan unos pocos puntos, muy lentos.",
+      "size": "m",
+      "fill": "orange",
+      "page": "cauce"
+    },
+    "t_pluma": {
+      "x": 0,
+      "y": -320,
+      "text": "5 · Pluma",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "pluma"
+    },
+    "n_pluma": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Con buena letra.»\n\nLa misma línea, con mano: engorda al bajar y se afina al subir, como la letra inglesa. Toda la inclinación sale de la A (25,2°).\n\n- Portada: una rúbrica que entra suelta y se calma.\n- Problema: tres renglones de escritura apurada. Solución: un solo gesto limpio.\n- Etapas: tres planas de caligrafía. Los palotes se emparejan, el mismo óvalo se repite, los óvalos crecen.\n- Títulos: el rosetón de un sello, de un solo trazo. Fraude: el mismo § muchas veces.\n- Decide: la firma, grande.\n- Cierre: la A de la marca en dos trazos, uno que sube y otro que baja.",
+      "size": "m",
+      "fill": "orange",
+      "page": "pluma"
+    },
+    "t_renglon": {
+      "x": 0,
+      "y": -320,
+      "text": "6 · Renglón",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "renglon"
+    },
+    "n_renglon": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Entre líneas.»\n\nLa página entera está rayada y las líneas se abren alrededor de cada texto. Con el mouse también se separan.\n\n- Portada: los renglones se apartan y dejan ver el título.\n- Problema: tiemblan, cada uno por su lado. Solución: quedan rectos.\n- Etapas: se juntan, laten todos iguales, crecen.\n- Con el mouse, las líneas se abren a su paso.\n- Cierre: se levantan como una carpa sobre la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "renglon"
+    },
+    "t_cuerda": {
+      "x": 0,
+      "y": -320,
+      "text": "7 · Cuerda",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "cuerda"
+    },
+    "n_cuerda": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Afinado a tu equipo.»\n\nDe noche. Catorce cuerdas, de gruesa a fina, cortadas para dejar pasar el texto. Sueltas en el problema, tensas después; vibran con el mouse.\n\n- Portada: las cuerdas se tensan alrededor del título.\n- Problema: están flojas. Solución: se afinan.\n- Con el mouse se pulsan y vibran un momento.\n- Con Cauce, una de las dos que van de noche.\n- Cierre: las cuerdas terminan en la A, como en un arpa.",
+      "size": "m",
+      "fill": "orange",
+      "page": "cuerda"
+    },
+    "t_relieve": {
+      "x": 0,
+      "y": -320,
+      "text": "8 · Relieve",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "relieve"
+    },
+    "n_relieve": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Conocer el terreno.»\n\nUn mapa de curvas de nivel, vivo, que rodea cada texto como una isla. Un camino punteado bermellón lo cruza de la portada al pie.\n\n- Portada: el terreno que vamos a recorrer.\n- Problema: cerros por todos lados. Solución: el terreno se abre.\n- Etapas: una cumbre, tres iguales, una más grande, unidas por el camino.\n- El camino se corta donde hay texto: nunca pasa por encima.\n- Cierre: las curvas toman la forma de la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "relieve"
+    },
+    "t_molde": {
+      "x": 0,
+      "y": -320,
+      "text": "9 · Molde",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "molde"
+    },
+    "n_molde": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Cortado a tu medida.»\n\nLa mesa de un sastre: moldes de papel, huincha de medir al costado, una chaqueta a medio hilvanar, puntadas y tijera.\n\n- Portada: los moldes sueltos de una chaqueta. Al costado, la huincha mide la página.\n- Solución: la misma chaqueta, mitad hilvanada, mitad terminada.\n- Etapas: medir, coser parejo, sacar más tallas del mismo molde.\n- Casos: el puño al que le faltaba un botón, y el molde repetido.\n- Decide: la tijera corta donde el abogado dice.\n- Cierre: la A es la última pinza, cosida.",
+      "size": "m",
+      "fill": "orange",
+      "page": "molde"
+    },
+    "t_fiel": {
+      "x": 0,
+      "y": -320,
+      "text": "10 · Fiel",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "fiel"
+    },
+    "n_fiel": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «En su justa medida.»\n\nUna balanza reducida a una línea, planos y círculos. El fiel es la aguja que marca el equilibrio. La única que trabaja con masas y no con trazos.\n\n- Portada: un peso grande inclina la página; al bajar rueda y la nivela.\n- Problema: caen decenas de pesos y la recta cede.\n- Solución: quedan en orden, y la línea, horizontal.\n- Decide: un solo peso, al centro.\n- Cierre: la A es el punto de apoyo.",
+      "size": "m",
+      "fill": "orange",
+      "page": "fiel"
+    },
+    "t_sello": {
+      "x": 0,
+      "y": -320,
+      "text": "11 · Sello",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "sello"
+    },
+    "n_sello": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Con sello propio.»\n\nGuilloché, el dibujo de seguridad de billetes, acciones y escrituras: rosetas, orlas y marcos. Toda la página va al centro, como un certificado.\n\n- Portada: el título adentro de una roseta que gira apenas.\n- Problema: ondas que chocan. Solución: las mismas, en fase.\n- Etapas: tres rosetas, cada una más compleja.\n- Casos: dos certificados con su marco.\n- Decide: la firma y el sello encima.\n- Cierre: la A al centro de la última roseta.",
+      "size": "m",
+      "fill": "orange",
+      "page": "sello"
+    },
+    "t_nudo": {
+      "x": 0,
+      "y": -320,
+      "text": "12 · Nudo",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "nudo"
+    },
+    "n_nudo": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Se desata.»\n\nUna cuerda negra y gruesa con un nudo que se suelta al bajar. Los cruces pasan por encima y por debajo de verdad.\n\n- Portada: el nudo se va soltando a medida que bajas.\n- Problema: varias cuerdas se enredan. Solución: una sola, tirante.\n- Etapas: el rollo ordenado, las vueltas iguales, las vueltas que crecen.\n- Casos: el lazo que cierra una carpeta, y el mismo nudo muchas veces.\n- Decide: una vuelta que solo el abogado cierra.\n- Cierre: la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "nudo"
+    },
+    "t_signo": {
+      "x": 0,
+      "y": -320,
+      "text": "13 · Signo",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "signo"
+    },
+    "n_signo": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Punto y aparte.»\n\nPantalla partida: a la izquierda, sobre negro, un signo de puntuación enorme que se transforma en el siguiente; a la derecha, el texto, tranquilo.\n\n- ¶ Punto y aparte. … Papeles que no terminan. : La solución.\n- { } Ordena. 〃 Ídem, automatiza. + Crece.\n- § Los casos. · Punto final: decide el abogado. ( ) Tus datos, adentro.\n- En el sitio el signo queda fijo y cambia con la lectura. En este canvas se ve uno por sección.\n- Cierre: el signo termina siendo la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "signo"
+    },
+    "t_mesa": {
+      "x": 0,
+      "y": -320,
+      "text": "14 · Mesa",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "mesa"
+    },
+    "n_mesa": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Despejar la mesa.»\n\nUn escritorio visto de frente, en distintos momentos del día. La cubierta es la línea y todo se apoya en ella. La más cercana a Trazo por su ilustración.\n\n- Portada: mañana, pilas de papel que se tambalean, un café, unos lentes.\n- Problema: las pilas tapan la lámpara. Solución: las mismas hojas, en sus bandejas.\n- Etapas: emparejar, escribir solo, crecer con el mismo reloj.\n- Casos: una casa con su carpeta, y un estante de archivadores iguales.\n- Decide: de noche, bajo la lámpara, la firma.\n- Cierre: la mesa despejada, y la luz de la lámpara es la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "mesa"
+    },
+    "t_capas": {
+      "x": 0,
+      "y": -320,
+      "text": "15 · Capas",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "capas"
+    },
+    "n_capas": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Una cosa a la vez.»\n\nLa página es una pila de hojas: cada una sube, cubre a la anterior y deja a la vista solo su canto. Letra enorme y dibujos hechos solo con rectas.\n\n- Cada sección es una hoja; arriba se van juntando los cantos de lo ya leído.\n- Problema: rectas en cualquier dirección. Solución: las mismas, parejas.\n- Etapas: se agrupan, el grupo se repite, los grupos crecen.\n- Casos: la línea que faltaba, y muchas pilas iguales.\n- En el sitio las hojas se deslizan una sobre otra. En este canvas se ven una debajo de otra.\n- Cierre: la A, en la última hoja.",
+      "size": "m",
+      "fill": "orange",
+      "page": "capas"
+    }
+  },
   "order": [
     "Main.dc.html",
+    "Hilo.dc.html",
+    "Hilo-movil.dc.html",
+    "Horizonte.dc.html",
+    "Horizonte-movil.dc.html",
+    "Pliegue.dc.html",
+    "Pliegue-movil.dc.html",
+    "Cauce.dc.html",
+    "Cauce-movil.dc.html",
+    "Pluma.dc.html",
+    "Pluma-movil.dc.html",
+    "Renglon.dc.html",
+    "Renglon-movil.dc.html",
+    "Cuerda.dc.html",
+    "Cuerda-movil.dc.html",
+    "Relieve.dc.html",
+    "Relieve-movil.dc.html",
+    "Molde.dc.html",
+    "Molde-movil.dc.html",
+    "Fiel.dc.html",
+    "Fiel-movil.dc.html",
+    "Sello.dc.html",
+    "Sello-movil.dc.html",
+    "Nudo.dc.html",
+    "Nudo-movil.dc.html",
+    "Signo.dc.html",
+    "Signo-movil.dc.html",
+    "Mesa.dc.html",
+    "Mesa-movil.dc.html",
+    "Capas.dc.html",
+    "Capas-movil.dc.html",
+    "Trazo.dc.html",
+    "Trazo-movil.dc.html",
     "Telon.dc.html",
     "Telon-movil.dc.html",
     "Prisma.dc.html",
@@ -336,8 +1141,6 @@
     "AlMargen-movil.dc.html",
     "Hojas.dc.html",
     "Hojas-movil.dc.html",
-    "Trazo.dc.html",
-    "Trazo-movil.dc.html",
     "Cotas.dc.html",
     "Cotas-movil.dc.html",
     "Lente.dc.html",
@@ -355,228 +1158,123 @@
     "Umbral.dc.html",
     "Umbral-movil.dc.html"
   ],
-  "notes": {
-    "t_telon": {
-      "x": 0,
-      "y": -320,
-      "text": "1 · Telón",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "telon"
+  "pages": [
+    {
+      "id": "portada",
+      "name": "Portada"
     },
-    "n_telon": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Rescatada · 2D · «Ordena. Automatiza. Crece.»\n\nQué cambió:\n- La portada de Escenario queda intacta («al borde de la perfección»).\n- La A se forma una sola vez, en la portada; antes eran tres.\n- «Crece» ahora son hojas ordenadas.\n- Los casos se leen como «apps que ya tenemos».\n- El cierre son los relojes de Horas: «Tus horas, de vuelta». Arrancan desordenados, se sincronizan y retroceden tres horas.",
-      "size": "m",
-      "fill": "orange",
-      "page": "telon"
+    {
+      "id": "hilo",
+      "name": "1 · Hilo"
     },
-    "t_prisma": {
-      "x": 0,
-      "y": -320,
-      "text": "2 · Prisma",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "prisma"
+    {
+      "id": "horizonte",
+      "name": "2 · Horizonte"
     },
-    "n_prisma": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Rescatada · 2D · «Entra disperso. Sale listo para revisar.»\n\nQué cambió:\n- «Partimos de cómo ya trabaja tu equipo» ahora ordena: entra la mezcla y salen procesos terminados.\n- Títulos en tres tiempos: busca dónde falta, lo pide, lo automatiza.\n- El laberinto respeta sus paredes, se resuelve solo y con calma, y la A queda más oculta.\n\nPor revisar: en la grilla hexagonal, las piernas de la A salen escalonadas.",
-      "size": "m",
-      "fill": "orange",
-      "page": "prisma"
+    {
+      "id": "pliegue",
+      "name": "3 · Pliegue"
     },
-    "t_al-margen": {
-      "x": 0,
-      "y": -320,
-      "text": "3 · Al margen",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "al-margen"
+    {
+      "id": "cauce",
+      "name": "4 · Cauce"
     },
-    "n_al-margen": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Rescatada · 2D · «Tú marcas lo que importa. Lo que se repite, lo programamos.»\n\nQué cambió:\n- El visitante marca frases de nuestro texto y al margen ve qué haríamos con ellas («Se repite → lo programamos»).\n- La mesa de agentes ahora tiene Probar y Corregir: Corregir repite la corrección.\n- En la Ley 20.009, el escrito se arma solo al lado.\n\nPor revisar: los tres agentes siguen dibujados como A.",
-      "size": "m",
-      "fill": "orange",
-      "page": "al-margen"
+    {
+      "id": "pluma",
+      "name": "5 · Pluma"
     },
-    "t_hojas": {
-      "x": 0,
-      "y": -320,
-      "text": "4 · Hojas (3D)",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "hojas"
+    {
+      "id": "renglon",
+      "name": "6 · Renglón"
     },
-    "n_hojas": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Rescatada · 3D · «Cada semana llegan cientos de papeles.»\n\nQué cambió:\n- Tarjetas claras de papel, sin velo («tan claras»).\n- Más presencia: hojas impresas que se curvan, sombras reales en el suelo y una A monolítica.\n- La cámara da casi una vuelta a la A y llega de frente justo antes de la solución.\n- Las pilas son orgánicas, sin filas.\n- Three.js va local.\n- Hay niveles para equipos de gama baja y una versión quieta si no hay WebGL.",
-      "size": "m",
-      "fill": "orange",
-      "page": "hojas"
+    {
+      "id": "cuerda",
+      "name": "7 · Cuerda"
     },
-    "t_trazo": {
-      "x": 0,
-      "y": -320,
-      "text": "5 · Trazo",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "trazo"
+    {
+      "id": "relieve",
+      "name": "8 · Relieve"
     },
-    "n_trazo": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Del enredo, una línea.»\n\nUn solo trazo recorre la página. Empieza como un ovillo junto al titular y se desenreda al bajar. En el camino dibuja la pila de papeles, la resma ordenada, el ciclo, el perfil que sube, la casa con su carpeta, las hojas idénticas y la firma del abogado. Cierra trazando el contorno exacto de la A, que se rellena en bermellón.\n\nEs la tendencia del «trabajo a trazo».",
-      "size": "m",
-      "fill": "gray",
-      "page": "trazo"
+    {
+      "id": "molde",
+      "name": "9 · Molde"
     },
-    "t_cotas": {
-      "x": 0,
-      "y": -320,
-      "text": "6 · Cotas",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "cotas"
+    {
+      "id": "fiel",
+      "name": "10 · Fiel"
     },
-    "n_cotas": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Medimos antes de construir.»\n\n«A la medida», al pie de la letra: la página es un juego de láminas de plano. Las cotas miden con palabras («Lo que se repite», «Lo que decide el abogado»).\n\nLa A aparece una sola vez, como flecha del norte. «Decide el abogado» es la casilla «Firma del responsable» del cajetín. El cierre es una lámina en blanco: «Pide tu levantamiento».",
-      "size": "m",
-      "fill": "gray",
-      "page": "cotas"
+    {
+      "id": "sello",
+      "name": "11 · Sello"
     },
-    "t_lente": {
-      "x": 0,
-      "y": -320,
-      "text": "7 · Lente",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "lente"
+    {
+      "id": "nudo",
+      "name": "12 · Nudo"
     },
-    "n_lente": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Cada dato, con su fuente.»\n\nLa lupa de la propuesta Lupa, convertida en instrumento. Bajo el lente, la resolución se vuelve datos, y el panel «Datos encontrados» indica la página y la línea de cada uno.\n\nSe presenta como algo que construimos para un equipo de litigación, no como un producto.\n\nPor revisar: «dentro de quinto día» aparece como «5 días».",
-      "size": "m",
-      "fill": "gray",
-      "page": "lente"
+    {
+      "id": "signo",
+      "name": "13 · Signo"
     },
-    "t_armado": {
-      "x": 0,
-      "y": -320,
-      "text": "8 · Armado",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "armado"
+    {
+      "id": "mesa",
+      "name": "14 · Mesa"
     },
-    "n_armado": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Tú dices qué se repite. Nosotros lo construimos.»\n\nEl visitante marca las tareas que se repiten en su equipo y ve armarse el sistema que le construiríamos: módulos, núcleo, Revisa y Decide el abogado.\n\nLos casos son dos «sistemas ya construidos». En el contacto, los enlaces llevan las tareas marcadas.\n\nPor revisar: a qué módulo va cada tarea.",
-      "size": "m",
-      "fill": "gray",
-      "page": "armado"
+    {
+      "id": "capas",
+      "name": "15 · Capas"
     },
-    "t_manifiesto": {
-      "x": 0,
-      "y": -320,
-      "text": "9 · Manifiesto",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "manifiesto"
+    {
+      "id": "trazo",
+      "name": "Origen · Trazo"
     },
-    "n_manifiesto": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Lo mecánico, resuelto. El criterio, tuyo.»\n\nLa sobriedad de un estudio de marca: una afirmación por panel, alternando negro y hueso, con un índice del 01 al 06.\n\nLa A aparece una sola vez: gigante, quieta y recortada contra el primer panel.\n\nLos casos se muestran como trabajos de estudio: dos piezas grandes en SVG con su leyenda.\n\nEn movimiento solo suben las palabras de cada titular.",
-      "size": "m",
-      "fill": "gray",
-      "page": "manifiesto"
+    {
+      "id": "telon",
+      "name": "Material · Telón"
     },
-    "t_punto": {
-      "x": 0,
-      "y": -320,
-      "text": "10 · Punto",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "punto"
+    {
+      "id": "prisma",
+      "name": "Material · Prisma"
     },
-    "n_punto": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Punto por punto.»\n\nCada punto es un trámite. Retoma el «Ordena» de Trama sin su vértigo: los puntos derivan, se agrupan, cruzan la A y se asientan en una cúpula que crece. Un ciclo de unos 14 segundos.\n\nCada sección usa los puntos de otra manera: una retícula, una ruta, la cadena de títulos con el punto que faltaba y el umbral de revisión del abogado.",
-      "size": "m",
-      "fill": "gray",
-      "page": "punto"
+    {
+      "id": "al-margen",
+      "name": "Material · Al margen"
     },
-    "t_corte": {
-      "x": 0,
-      "y": -320,
-      "text": "11 · Corte",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "corte"
+    {
+      "id": "hojas",
+      "name": "Material · Hojas (3D)"
     },
-    "n_corte": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 2D · «Lo mismo, en orden.»\n\nAntes y después, separados por un corte con el ángulo exacto del trazo izquierdo de la A. «Hoy» sobre negro, «Con tu sistema» sobre hueso, en una tabla con la fuente de cada dato. El corte se arrastra.\n\nEn el cierre sube el segundo trazo y forma la A, junto a «Como se pide.» en diagonal.\n\nPor revisar: que un abogado valide el vencimiento de ejemplo.",
-      "size": "m",
-      "fill": "gray",
-      "page": "corte"
+    {
+      "id": "cotas",
+      "name": "Material · Cotas"
     },
-    "t_taller": {
-      "x": 0,
-      "y": -320,
-      "text": "12 · Taller (3D)",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "taller"
+    {
+      "id": "lente",
+      "name": "Material · Lente"
     },
-    "n_taller": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 3D · «Cada pieza, en su lugar.»\n\nEl software a la medida contado como oficio: una maqueta clara, con luz de día, y una sola A bermellón. Las piezas sueltas se agrupan por material, un carro recorre un riel en bucle y la obra se arma, escalonada y asimétrica. La cámara da una vuelta alrededor de la A.\n\nLos casos son axonometrías de línea fina.\n\nPor revisar: en dos transiciones la A pasa un instante de canto.",
-      "size": "m",
-      "fill": "gray",
-      "page": "taller"
+    {
+      "id": "armado",
+      "name": "Material · Armado"
     },
-    "t_umbral": {
-      "x": 0,
-      "y": -320,
-      "text": "13 · Umbral (3D)",
-      "kind": "title1",
-      "maxW": 1910,
-      "page": "umbral"
+    {
+      "id": "manifiesto",
+      "name": "Material · Manifiesto"
     },
-    "n_umbral": {
-      "x": 1990,
-      "y": 0,
-      "w": 380,
-      "text": "Nueva · 3D · «Del otro lado, el trabajo está en orden.»\n\nLas imágenes de Primera luz, en vivo: la A como puerta de luz en una sala oscura. Al bajar, la cámara la cruza; del otro lado, el trabajo está apilado y en orden.\n\nOrdena, automatiza y crece llevan la luz de izquierda, centro y derecha. Se renderiza con raymarching en WebGL puro, con sombras blandas y reflejo.\n\nPor revisar: el reflejo bermellón en el suelo y el rendimiento en equipos lentos.",
-      "size": "m",
-      "fill": "gray",
-      "page": "umbral"
+    {
+      "id": "punto",
+      "name": "Material · Punto"
+    },
+    {
+      "id": "corte",
+      "name": "Material · Corte"
+    },
+    {
+      "id": "taller",
+      "name": "Material · Taller (3D)"
+    },
+    {
+      "id": "umbral",
+      "name": "Material · Umbral (3D)"
     }
-  },
-  "designSystems": []
+  ],
+  "title": "Macte · Landing, segunda selección"
 }

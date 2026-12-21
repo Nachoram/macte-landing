@@ -1,0 +1,9 @@
+Familia Trazo · «Conocer el terreno.»
+
+Un mapa de curvas de nivel, vivo, que rodea cada texto como una isla. Un camino punteado bermellón lo cruza de la portada al pie.
+
+- Portada: el terreno que vamos a recorrer.
+- Problema: cerros por todos lados. Solución: el terreno se abre.
+- Etapas: una cumbre, tres iguales, una más grande, unidas por el camino.
+- El camino se corta donde hay texto: nunca pasa por encima.
+- Cierre: las curvas toman la forma de la A.

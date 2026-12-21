@@ -1,33 +1,62 @@
-# Macte: selección de propuestas (segunda vuelta)
+# Macte: selección de landings
 
-Propuestas de landing armadas con lo que se rescató en la reunión del 17 de diciembre de 2026 (Ignacio y Mauro). En la primera vuelta hubo 8; de esas se quedan **Telón, Prisma, Al margen y Hojas**, pulidas, y se suman **9 nuevas**, dos de ellas en 3D. Ninguna está elegida.
+Quince landings hechas a partir de **Trazo**: cinco primeras y diez nuevas. En la segunda vuelta hubo 13 propuestas, armadas con lo que se rescató en la reunión del 17 de diciembre de 2026 (Ignacio y Mauro); de esas quedó Trazo, por fluida, simple y elegante, con una animación que acompaña y no distrae. Las otras 12 salen de la carrera pero no se borran: quedan como material gráfico. Todavía no hay una elegida.
 
 El estándar es el de un estudio como Moving Brands o Dana Kipp Design: una sola idea por propuesta, llevada con rigor de la portada al pie, con oficio en cada detalle.
 
 ## Para verlas
 
 - `index.html`: visor con tamaño de escritorio y de celular.
-- El canvas de diseño «Macte · Landing, segunda selección» en claude.ai: una página por propuesta, con la versión de escritorio y la de celular lado a lado.
+- El canvas de diseño «Macte · Landing, segunda selección» en claude.ai: una página por landing, con la versión de escritorio y la de celular lado a lado, y después las del material gráfico.
 
 Las páginas funcionan sin servidor; con internet cargan Manrope.
 
-## Las trece
+## Las quince
 
-| N.º | Nombre | Archivo | La idea |
-|---|---|---|---|
-| 1 | Telón | `src/s1.mjs` | Portada de Escenario: trazos sueltos que se ordenan en la A. Fondo negro. Los «libros» de Escenario en estudios de títulos y el cierre «se repite en tu equipo» de Pliego de día. |
-| 2 | Prisma | `src/s2.mjs` | El prisma de Corriente: el desorden choca con la A y sale ordenado. Casos de Corriente y laberinto de cierre. |
-| 3 | Al margen | `src/s3.mjs` | Subrayado sobre nuestro propio texto y los agentes de En vivo: cada A lee, redacta o revisa. |
-| 4 | Hojas (3D) | `src/s6.mjs` | Cientos de hojas impresas giran en 3D en tiempo real alrededor de una A monolítica, con sombras reales. La cámara rodea la A y llega a ella antes de la solución. Tarjetas claras. |
-| 5 | Trazo | `src/s9.mjs` | Ilustración a trazo continuo que se dibuja sola: la mesa de un equipo legal, el flujo y la A. La otra tendencia que nombró Ignacio frente al 3D. |
-| 6 | Cotas | `src/s10.mjs` | «A la medida» al pie de la letra: plano técnico con cotas que miden el proceso del equipo antes de construir. |
-| 7 | Lente | `src/s11.mjs` | La lupa de la propuesta inmersiva Lupa: bajo el lente, el documento se vuelve datos con su fuente. |
-| 8 | Armado | `src/s12.mjs` | El visitante marca qué se repite en su equipo y ve armarse el sistema que le construiríamos. |
-| 9 | Manifiesto | `src/s13.mjs` | Tipográfica y sobria: una afirmación por pantalla, casos como clientes en una grilla, al estilo de un estudio de marca. |
-| 10 | Punto | `src/s14.mjs` | «Punto por punto»: cada punto es un trámite. El orden de Trama, sin vértigo: los puntos se agrupan, pasan por la A y vuelven resueltos. |
-| 11 | Corte | `src/s15.mjs` | Hoy y con tu sistema, lado a lado: el visitante arrastra el corte, y el corte es el trazo de la A. |
-| 12 | Taller (3D) | `src/s16.mjs` | Software a la medida como oficio: piezas sueltas en 3D que, al bajar, se ensamblan en una obra precisa alrededor de la A. Fondo claro, sombras reales. |
-| 13 | Umbral (3D) | `src/s17.mjs` | Las imágenes de Primera luz hechas 3D en tiempo real: la A como umbral de luz que se cruza al bajar, con sombras trazadas por rayos. |
+De la 1 a la 5 son la primera tanda; de la 6 a la 15, la segunda. En las diez nuevas cada una tiene su propia estructura de página, su peso de línea y su gesto, para que no se parezcan entre sí.
+
+| N.º | Nombre | Archivo | Título | La línea |
+|---|---|---|---|---|
+| 1 | Hilo | `src/s18.mjs` | Sigue el hilo. | Un hilo bermellón que subraya la palabra que importa en cada frase. Sin dibujos: la letra es la imagen. |
+| 2 | Horizonte | `src/s19.mjs` | Del ruido a la calma. | Una línea horizontal de borde a borde: ruido, hojas, pulso, firma. La A se levanta del horizonte. |
+| 3 | Pliegue | `src/s20.mjs` | De una hoja, un sistema. | La línea dibuja papel que se pliega al bajar. La hoja doblada, de frente, es la A. Proyección propia en SVG, sin librería 3D. |
+| 4 | Cauce | `src/s21.mjs` | Todo encuentra su cauce. | De noche. Muchas líneas enredadas bajan por un solo cauce, se abren en tres y en dos, y terminan en una. |
+| 5 | Pluma | `src/s22.mjs` | Con buena letra. | Caligrafía: la línea engorda al bajar y se afina al subir. Planas, sello, firma y la A en dos trazos. |
+| 6 | Renglón | `src/s23.mjs` | Entre líneas. | La página entera está rayada y las líneas se abren alrededor de cada texto. Con el mouse también se separan. |
+| 7 | Cuerda | `src/s24.mjs` | Afinado a tu equipo. | De noche. Catorce cuerdas, de gruesa a fina, cortadas para dejar pasar el texto. Sueltas en el problema, tensas después; vibran con el mouse. |
+| 8 | Relieve | `src/s25.mjs` | Conocer el terreno. | Un mapa de curvas de nivel, vivo, que rodea cada texto como una isla. Un camino punteado bermellón lo cruza de la portada al pie. |
+| 9 | Molde | `src/s26.mjs` | Cortado a tu medida. | La mesa de un sastre: moldes de papel, huincha de medir al costado, una chaqueta a medio hilvanar, puntadas y tijera. |
+| 10 | Fiel | `src/s27.mjs` | En su justa medida. | Una balanza reducida a una línea, planos y círculos. El fiel es la aguja que marca el equilibrio. La única que trabaja con masas y no con trazos. |
+| 11 | Sello | `src/s28.mjs` | Con sello propio. | Guilloché, el dibujo de seguridad de billetes, acciones y escrituras: rosetas, orlas y marcos. Toda la página va al centro, como un certificado. |
+| 12 | Nudo | `src/s29.mjs` | Se desata. | Una cuerda negra y gruesa con un nudo que se suelta al bajar. Los cruces pasan por encima y por debajo de verdad. |
+| 13 | Signo | `src/s30.mjs` | Punto y aparte. | Pantalla partida: a la izquierda, sobre negro, un signo de puntuación enorme que se transforma en el siguiente; a la derecha, el texto, tranquilo. |
+| 14 | Mesa | `src/s31.mjs` | Despejar la mesa. | Un escritorio visto de frente, en distintos momentos del día. La cubierta es la línea y todo se apoya en ella. La más cercana a Trazo por su ilustración. |
+| 15 | Capas | `src/s32.mjs` | Una cosa a la vez. | La página es una pila de hojas: cada una sube, cubre a la anterior y deja a la vista solo su canto. Letra enorme y dibujos hechos solo con rectas. |
+
+Lo que comparten está en `src/trazo-base.mjs`: la grilla, la letra y el motor de movimiento (`seguir`, `figura`, `latir` y, para una sola línea en toda la página, `recorrer`; para las diez nuevas, `mosaico`, `cuadro`, `lineas`, `raton` y `fijar`). Reglas de la familia:
+
+- La animación sigue a la lectura: avanza con el scroll, suavizada, y no se adelanta al texto.
+- Nada se dibuja encima del texto chico.
+- Una idea de línea por página. La A como gesto, una sola vez y al final.
+- El bermellón se guarda para la A y para lo que dirige la atención.
+
+## El origen y el material gráfico
+
+| Nombre | Archivo | La idea |
+|---|---|---|
+| **Trazo** (el origen) | `src/s9.mjs` | Ilustración a trazo continuo que se dibuja sola: la mesa de un equipo legal, el flujo y la A. La otra tendencia que nombró Ignacio frente al 3D. |
+| Telón | `src/s1.mjs` | Portada de Escenario: trazos sueltos que se ordenan en la A. Fondo negro. Los «libros» de Escenario en estudios de títulos y el cierre «se repite en tu equipo» de Pliego de día. |
+| Prisma | `src/s2.mjs` | El prisma de Corriente: el desorden choca con la A y sale ordenado. Casos de Corriente y laberinto de cierre. |
+| Al margen | `src/s3.mjs` | Subrayado sobre nuestro propio texto y los agentes de En vivo: cada A lee, redacta o revisa. |
+| Hojas (3D) | `src/s6.mjs` | Cientos de hojas impresas giran en 3D en tiempo real alrededor de una A monolítica, con sombras reales. La cámara rodea la A y llega a ella antes de la solución. Tarjetas claras. |
+| Cotas | `src/s10.mjs` | «A la medida» al pie de la letra: plano técnico con cotas que miden el proceso del equipo antes de construir. |
+| Lente | `src/s11.mjs` | La lupa de la propuesta inmersiva Lupa: bajo el lente, el documento se vuelve datos con su fuente. |
+| Armado | `src/s12.mjs` | El visitante marca qué se repite en su equipo y ve armarse el sistema que le construiríamos. |
+| Manifiesto | `src/s13.mjs` | Tipográfica y sobria: una afirmación por pantalla, casos como clientes en una grilla, al estilo de un estudio de marca. |
+| Punto | `src/s14.mjs` | «Punto por punto»: cada punto es un trámite. El orden de Trama, sin vértigo: los puntos se agrupan, pasan por la A y vuelven resueltos. |
+| Corte | `src/s15.mjs` | Hoy y con tu sistema, lado a lado: el visitante arrastra el corte, y el corte es el trazo de la A. |
+| Taller (3D) | `src/s16.mjs` | Software a la medida como oficio: piezas sueltas en 3D que, al bajar, se ensamblan en una obra precisa alrededor de la A. Fondo claro, sombras reales. |
+| Umbral (3D) | `src/s17.mjs` | Las imágenes de Primera luz hechas 3D en tiempo real: la A como umbral de luz que se cruza al bajar, con sombras trazadas por rayos. |
 
 En `src/descartadas/` quedan En lo principal, Manecillas, Folio y Órbita, de la primera vuelta. No se generan.
 
@@ -92,7 +121,7 @@ node build.mjs s9 s10   # solo esas
 Para el canvas de diseño:
 
 ```
-node medir.mjs          # alturas en modo canvas (alturas-canvas.json) y miniaturas de portada (requiere Chrome)
+node medir.mjs [página] # alturas en modo canvas (alturas-canvas.json) y miniaturas de portada (requiere Chrome)
 node canvas.mjs         # project/: canvas.json, Main.dc.html y dos mesas por propuesta (escritorio y celular)
 ```
 
@@ -105,5 +134,5 @@ Cada `src/sN.mjs` exporta `{css, html, js}`, igual que las propuestas de `../pro
 - Dominio y correo definitivos (hoy `contacto@lex-ai.cl`) y la herramienta real para agendar 30 minutos.
 - Eslogan: Software Factory Legal o Legal Automation. Hoy dice «Software legal a la medida». Primero se define la estética, después el texto.
 - Confirmar que «Pagas cuando el sistema ya funciona en tu equipo» calza con el cobro real.
-- Decidir si se usa 3D, con opiniones externas y una prueba en equipos de gama baja.
+- Elegir una de las quince, o qué partes de cada una se juntan.
 - Los títulos de portada son borradores, distintos en cada una para poder compararlos.

@@ -1,0 +1,12 @@
+Familia Trazo · «De una hoja, un sistema.»
+
+La línea dibuja papel, y el papel se pliega mientras se lee. Es la que más se parece al trabajo de un estudio.
+
+- Portada: una hoja escrita empieza a doblarse.
+- Problema: las hojas caen y se amontonan. Solución: una hoja se pliega en bandeja y las recibe.
+- Etapas: la resma se empareja, el mismo pliegue se repite, el pliegue crece.
+- Títulos: la carpeta que recibe la hoja que faltaba. Fraude: un fuelle de caras iguales.
+- Decide: la firma sobre la hoja.
+- Cierre: la hoja doblada gira hasta quedar de frente y es la A, con su ángulo exacto.
+
+Son polígonos proyectados a mano: no usa librería 3D.

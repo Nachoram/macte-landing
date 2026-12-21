@@ -1,4 +1,4 @@
-Rescatada · 2D · «Tú marcas lo que importa. Lo que se repite, lo programamos.»
+Material gráfico · 2D · «Tú marcas lo que importa. Lo que se repite, lo programamos.»
 
 Qué cambió:
 - El visitante marca frases de nuestro texto y al margen ve qué haríamos con ellas («Se repite → lo programamos»).

@@ -1,8 +1,8 @@
-Rescatada · 2D · «Ordena. Automatiza. Crece.»
+Material gráfico · 2D · «Ordena. Automatiza. Crece.»
 
 Qué cambió:
 - La portada de Escenario queda intacta («al borde de la perfección»).
 - La A se forma una sola vez, en la portada; antes eran tres.
-- «Crece» ahora son hojas ordenadas.
+- Etapas: ya no son tres viñetas fijas. Una sola línea de trabajo, animada, cruza las tres columnas (01, 02, 03, con filetes). Ordena: los trazos sueltos se acomodan renglón a renglón en un documento. Automatiza: el agente lo lee de arriba abajo y los mismos trazos se rehacen en limpio, ya como hoja. Crece: las hojas se apilan en columnas que suben como un gráfico, cada una con su visto bueno, y la tanda se envía.
 - Los casos se leen como «apps que ya tenemos».
 - El cierre son los relojes de Horas: «Tus horas, de vuelta». Arrancan desordenados, se sincronizan y retroceden tres horas.
