@@ -1,4 +1,5 @@
-// 5 · Trazo. Una sola línea recorre la página entera, sobre papel hueso.
+// Trazo negro: la primera versión, hoy material gráfico. La elegida es s36, en bermellón, que hereda de este archivo.
+// Una sola línea recorre la página entera, sobre papel hueso.
 // Portada: la línea parte como un enredo junto al titular (el papeleo) y, al bajar, se desenreda.
 // Viaja por la página dibujando a línea continua: la pila de papeles, la línea que se calma, el archivo (ordena),
 // el bucle que se repite (automatiza), el perfil que sube (crece), la propiedad y su carpeta, las hojas iguales,
@@ -233,43 +234,77 @@ recorrido() {
   tr(this.cr(A.p), 'f');
   return T;
 }
+// ritmo(T, vh, fin): cuánto trazo toca en cada punto del scroll. La punta tiene que quedar siempre a la vista, entre el 30 % y
+// el 88 % del alto de la ventana: eso da, para cada punto de la línea, un scroll mínimo y uno máximo. Entre esos dos bordes se tira
+// una cuerda tensa: es el recorrido más parejo posible, sin frenazos ni carreras. Las figuras muy tupidas pesan menos que su largo,
+// para que tres dibujos en fila se repartan el scroll y no se lo lleve uno solo. Devuelve nudos [scroll, trazo], de menor a mayor.
+ritmo(T, vh, fin) {
+  const ds = 12, lo = [], up = [], B = []; let o = 0, e = 0, u = -1, L0 = 0;
+  // la A se completa mientras se ve entera, también en ventanas bajas
+  const z = T[T.length - 1].s; fin = Math.max(1, Math.min(fin, Math.max(z[0][1] - vh * .12, Math.max(...z.map((g) => g[7])) - vh * .84)));
+  T.forEach((t, i) => {
+    const L = this.largo(t.s).L, w = i && t.k === 'f' && L > 500 ? Math.sqrt(500 / L) : 1; let px, py, r = 0;
+    if (!i) { o = L0 = L; B.push([0, L0]); return; }
+    for (const g of t.s) for (let j = 0; j <= 8; j++) {
+      const v = j / 8, m = 1 - v, x = m * m * m * g[0] + 3 * m * m * v * g[2] + 3 * m * v * v * g[4] + v * v * v * g[6], y = m * m * m * g[1] + 3 * m * m * v * g[3] + 3 * m * v * v * g[5] + v * v * v * g[7];
+      if (px !== undefined) r += Math.hypot(x - px, y - py); px = x; py = y;
+      const b = Math.floor((e + Math.min(r, L) * w) / ds); while (u < b) { u++; lo[u] = -1e9; up[u] = 1e9; }
+      lo[b] = Math.max(lo[b], y - vh * .88); up[b] = Math.min(up[b], i === T.length - 1 ? fin : y - vh * .3);
+    }
+    o += L; e += L * w; B.push([e, o]);
+  });
+  const n = lo.length - 1; if (n < 1) return [[0, L0], [1, o]];
+  for (let k = 0; k <= n; k++) lo[k] = Math.min(fin, Math.max(k ? lo[k - 1] : 0, lo[k]));
+  for (let k = n - 1; k >= 0; k--) up[k] = Math.min(up[k], up[k + 1]);
+  for (let k = 0; k <= n; k++) up[k] = Math.min(fin, Math.max(up[k], lo[k]));
+  lo[n] = up[n] = fin;
+  const K = [[lo[0], 0]]; let i = 0, y = lo[0];
+  while (i < n) {
+    let a = -1e9, b = 1e9, ia = i + 1, ib = i + 1, c = 0;
+    for (let k = i + 1; k <= n; k++) {
+      const p = (lo[k] - y) / (k - i), q = (up[k] - y) / (k - i);
+      if (p > b) { c = ib; y = up[ib]; break; } if (q < a) { c = ia; y = lo[ia]; break; }
+      if (p >= a) { a = p; ia = k; } if (q <= b) { b = q; ib = k; }
+    }
+    if (!c) { c = n; y = fin; } i = c; K.push([y, i === n ? e : i * ds]);
+  }
+  // de peso a largo real: se juntan los nudos de la cuerda con los empalmes entre tramos
+  const en = (l, a, b, v) => { let k = 1; while (k < l.length - 1 && l[k][a] < v) k++; const p = l[k - 1], q = l[k], z = q[a] - p[a]; return z ? p[b] + (q[b] - p[b]) * this.cl((v - p[a]) / z) : q[b]; };
+  return [...new Set(K.map((v) => v[1]).concat(B.map((v) => v[0])))].sort((p, q) => p - q).map((v) => [en(K, 1, 0, v), en(B, 0, 1, v)]);
+}
 trazo(q) {
   const E = this.el, R = E.raiz, P = E.linea, lam = window.innerHeight > 2000, quieto = q || lam;
   R.classList.toggle('lam', lam);
-  let Z = [], tot = 0, k = 1, cur = 0, cola = 0, raf = 0, t0 = performance.now(), heroH = 1, ok = false;
+  let K = [], L0 = 0, tot = 0, k = 1, vh = 0, tope = 1, heroH = 1, pos = null, raf = 0, antes = 0, guion = 0, ok = false;
   const armar = () => {
     const W = R.clientWidth, H = R.offsetHeight; if (!W) return;
     E.hilo.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    const T = this.recorrido(); let d = '', o = 0, b = -1;
-    Z = T.map((t, i) => { const m = this.largo(t.s); t.s.forEach((g, j) => { if (!i && !j) d += 'M' + g[0].toFixed(1) + ' ' + g[1].toFixed(1); d += 'C' + g.slice(2).map((v) => v.toFixed(1)).join(' '); });
-      const z = { L: m.L, o }; o += m.L;
-      if (!i) { z.a = z.b = -1; } else { z.a = Math.max(b, m.y0); z.b = Math.max(z.a + (t.k === 'f' ? Math.min(m.L * .3, 240) : 1), m.y1); }
-      b = z.b; return z; });
-    P.setAttribute('d', d); tot = o; k = (P.getTotalLength() || o) / o; heroH = E.hero.offsetHeight; ok = true; pide();
+    const T = this.recorrido(); let d = '', o = 0;
+    T.forEach((t, i) => { const m = this.largo(t.s); t.s.forEach((g, j) => { if (!i && !j) d += 'M' + g[0].toFixed(1) + ' ' + g[1].toFixed(1); d += 'C' + g.slice(2).map((v) => v.toFixed(1)).join(' '); }); if (!i) L0 = m.L; o += m.L; });
+    P.setAttribute('d', d); tot = o; k = (P.getTotalLength() || o) / o; heroH = E.hero.offsetHeight; vh = window.innerHeight; tope = Math.max(1, H - vh);
+    // la A termina de dibujarse un poco antes del final de la página (en el celular la ventana crece al esconderse la barra)
+    K = this.ritmo(T, vh, Math.max(1, tope - Math.min(vh * .12, tope * .1))); ok = true; pide();
   };
-  const meta = () => {
-    const rr = R.getBoundingClientRect(), sy = -rr.top, pen = sy + window.innerHeight * .72; let h = 0;
-    for (const z of Z) { if (pen >= z.b) { h = z.o + z.L; continue; } if (pen > z.a) h = z.o + z.L * (pen - z.a) / (z.b - z.a); break; }
-    if (rr.bottom <= window.innerHeight + 4) h = tot;
-    const ti = (performance.now() - t0) / 1000; if (ti < 2.8) h = Math.min(h, Z[0].L * this.sm(ti / 2.8));
-    return [h, Z[0].L * this.sm(sy / (heroH * .8)), ti < 2.8];
-  };
-  const pinta = (h, c) => {
-    const v = Math.max(0, h - c);
+  // trazo que corresponde a un scroll dado
+  const largoEn = (y) => { if (y <= K[0][0]) return L0; for (let i = 1; i < K.length; i++) { const a = K[i - 1], b = K[i]; if (y < b[0]) return a[1] + (b[1] - a[1]) * (y - a[0]) / (b[0] - a[0]); } return tot; };
+  const paso = (ya) => {
+    raf = 0; if (!ok) return;
+    const dt = Math.min(64, antes ? ya - antes : 16.7), rr = R.getBoundingClientRect(), y = rr.bottom <= window.innerHeight + 2 ? tope : Math.max(0, Math.min(tope, -rr.top)); antes = ya;
+    // se suaviza el scroll, no el largo: así la línea llega apenas después que la mano, y nunca queda más de un quinto de ventana atrás
+    if (pos === null) pos = y; pos += (y - pos) * (1 - Math.exp(-dt / 90)); pos = Math.max(y - vh * .2, Math.min(y + vh * .2, pos)); if (Math.abs(y - pos) < .3) pos = y;
+    // el enredo se dibuja solo al cargar; si ya se está bajando, se apura para no frenar a nadie
+    if (guion < 1) guion = Math.min(1, guion + dt / 2800 + (y > 4 ? dt / 420 : 0));
+    const h = largoEn(pos) * this.sm(guion), c = Math.min(h, L0 * this.sm(pos / (heroH * .8))), v = h - c;
     P.style.visibility = v < .5 ? 'hidden' : 'visible';
     P.style.strokeDasharray = (v * k).toFixed(1) + ' ' + ((tot + 40) * k).toFixed(1); P.style.strokeDashoffset = (-c * k).toFixed(1);
     E.af.classList.toggle('on', h >= tot - 2);
-  };
-  const paso = () => {
-    raf = 0; if (!ok) return; const [h, c, intro] = meta();
-    cur += (h - cur) * .14; cola += (c - cola) * .14; if (Math.abs(h - cur) < .5) cur = h; if (Math.abs(c - cola) < .5) cola = c;
-    pinta(cur, cola); if (intro || cur !== h || cola !== c) pide();
+    if (guion < 1 || pos !== y) pide(); else antes = 0;
   };
   const pide = () => { if (quieto) { if (ok) { P.style.strokeDasharray = 'none'; P.style.strokeDashoffset = '0'; P.style.visibility = 'visible'; E.af.classList.add('on'); } return; } if (!raf) raf = requestAnimationFrame(paso); };
-  let rq = 0; const re = () => { if (!rq) rq = requestAnimationFrame(() => { rq = 0; armar(); }); };
+  let rq = 0; const re = () => { if (!rq) rq = requestAnimationFrame(() => { rq = 0; armar(); }); }, alto = () => { if (Math.abs(window.innerHeight - vh) > 140) re(); };
   const ro = new ResizeObserver(re); ro.observe(R); armar(); if (document.fonts) document.fonts.ready.then(re);
-  if (!quieto) { window.addEventListener('scroll', pide, { passive: true }); }
-  this.stop.push(() => { ro.disconnect(); cancelAnimationFrame(raf); cancelAnimationFrame(rq); window.removeEventListener('scroll', pide); R.classList.remove('lam'); });
+  if (!quieto) { window.addEventListener('scroll', pide, { passive: true }); window.addEventListener('resize', alto); }
+  this.stop.push(() => { ro.disconnect(); cancelAnimationFrame(raf); cancelAnimationFrame(rq); window.removeEventListener('scroll', pide); window.removeEventListener('resize', alto); R.classList.remove('lam'); });
 }
 }`;
 export default {css,html,js};

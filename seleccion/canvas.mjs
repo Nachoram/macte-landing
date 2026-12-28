@@ -6,21 +6,25 @@ const THREE_URL = '/_blob/c82225203c0a8ea88a6ccf08772baec4';
 export const P = [
  // [página, módulo, n.º (solo las landings), nombre, archivo, grupo, técnica, idea]
  ['hilo','s18',1,'Hilo','Hilo','Landing','2D','Un hilo que se sigue leyendo: subraya la palabra que importa y no necesita dibujos.'],
- ['horizonte','s19',2,'Horizonte','Horizonte','Landing','2D','Una línea de borde a borde que pasa del ruido a la calma. La A se levanta del horizonte.'],
- ['pliegue','s20',3,'Pliegue','Pliegue','Landing','2D','Una hoja que se dobla mientras lees. Doblada y vista de frente, es la A.'],
- ['cauce','s21',4,'Cauce','Cauce','Landing','2D','Muchas líneas llegan enredadas y bajan juntas por un solo cauce. La versión de noche.'],
- ['pluma','s22',5,'Pluma','Pluma','Landing','2D','La línea con mano: caligrafía que se carga al bajar y se afina al subir, hasta la firma.'],
- ['renglon','s23',6,'Renglón','Renglon','Landing','2D','La página entera está rayada, y las líneas se abren para dejar pasar cada texto.'],
- ['cuerda','s24',7,'Cuerda','Cuerda','Landing','2D','Catorce cuerdas de gruesa a fina, sobre negro. Sueltas al principio, afinadas al final.'],
- ['relieve','s25',8,'Relieve','Relieve','Landing','2D','Un mapa de curvas de nivel que se mueve despacio y rodea cada texto como una isla.'],
- ['molde','s26',9,'Molde','Molde','Landing','2D','La mesa del sastre: moldes, huincha, puntadas y tijera. Lo hecho a la medida, literal.'],
- ['fiel','s27',10,'Fiel','Fiel','Landing','2D','Una balanza reducida a lo mínimo: una línea, planos y círculos que buscan el equilibrio.'],
- ['sello','s28',11,'Sello','Sello','Landing','2D','El dibujo de los billetes y las escrituras: rosetas y orlas que nadie puede copiar.'],
- ['nudo','s29',12,'Nudo','Nudo','Landing','2D','Una cuerda gruesa con un nudo que se suelta mientras bajas. La más gráfica de las quince.'],
- ['signo','s30',13,'Signo','Signo','Landing','2D','Pantalla partida. A la izquierda, un signo de puntuación enorme que se transforma en el siguiente.'],
- ['mesa','s31',14,'Mesa','Mesa','Landing','2D','Un escritorio visto de frente, de la mañana a la noche. La cubierta es la línea.'],
- ['capas','s32',15,'Capas','Capas','Landing','2D','Hojas a pantalla completa que se apilan una sobre otra. Letra enorme, solo rectas.'],
- ['trazo','s9',0,'Trazo','Trazo','Origen','2D','Un solo trazo recorre la página: del enredo a la firma del abogado.'],
+ ['trazo-bermellon','s36',2,'Trazo','TrazoBermellon','Landing','2D','Un solo trazo bermellón recorre la página, del enredo a la firma del abogado.'],
+ ['cauce','s21',3,'Cauce','Cauce','Landing','2D','Muchas líneas llegan enredadas y bajan juntas por un solo cauce. La versión de noche.'],
+ ['a-la-par','s33',4,'A la par','ALaPar','Landing','2D','Dos líneas: tu equipo y el sistema. Se encuentran arriba, bajan juntas y entre las dos dibujan la A.'],
+ ['eco','s34',5,'Eco','Eco','Landing','2D','Una línea va adelante y veinticuatro la repiten, igual y un poco después. De noche.'],
+ ['angulo','s35',6,'Ángulo','Angulo','Landing','2D','Un alambre que de lado es un enredo. Al girar, se lee: una hoja, un sobre, una casa.'],
+ ['trazo','s9',0,'Trazo negro','Trazo','Material','2D','La primera Trazo, con la línea en negro. El color aparece recién al final, en la A.'],
+ ['horizonte','s19',0,'Horizonte','Horizonte','Material','2D','Una línea de borde a borde que pasa del ruido a la calma. La A se levanta del horizonte.'],
+ ['pliegue','s20',0,'Pliegue','Pliegue','Material','2D','Una hoja que se dobla mientras lees. Doblada y vista de frente, es la A.'],
+ ['pluma','s22',0,'Pluma','Pluma','Material','2D','La línea con mano: caligrafía que se carga al bajar y se afina al subir, hasta la firma.'],
+ ['renglon','s23',0,'Renglón','Renglon','Material','2D','La página entera está rayada, y las líneas se abren para dejar pasar cada texto.'],
+ ['cuerda','s24',0,'Cuerda','Cuerda','Material','2D','Catorce cuerdas de gruesa a fina, sobre negro. Sueltas al principio, afinadas al final.'],
+ ['relieve','s25',0,'Relieve','Relieve','Material','2D','Un mapa de curvas de nivel que se mueve despacio y rodea cada texto como una isla.'],
+ ['molde','s26',0,'Molde','Molde','Material','2D','La mesa del sastre: moldes, huincha, puntadas y tijera. Lo hecho a la medida, literal.'],
+ ['fiel','s27',0,'Fiel','Fiel','Material','2D','Una balanza reducida a lo mínimo: una línea, planos y círculos que buscan el equilibrio.'],
+ ['sello','s28',0,'Sello','Sello','Material','2D','El dibujo de los billetes y las escrituras: rosetas y orlas que nadie puede copiar.'],
+ ['nudo','s29',0,'Nudo','Nudo','Material','2D','Una cuerda gruesa con un nudo que se suelta mientras bajas. La más gráfica.'],
+ ['signo','s30',0,'Signo','Signo','Material','2D','Pantalla partida. A la izquierda, un signo de puntuación enorme que se transforma en el siguiente.'],
+ ['mesa','s31',0,'Mesa','Mesa','Material','2D','Un escritorio visto de frente, de la mañana a la noche. La cubierta es la línea.'],
+ ['capas','s32',0,'Capas','Capas','Material','2D','Hojas a pantalla completa que se apilan una sobre otra. Letra enorme, solo rectas.'],
  ['telon','s1',0,'Telón','Telon','Material','2D','Trazos sueltos que se ordenan en la A.'],
  ['prisma','s2',0,'Prisma','Prisma','Material','2D','El desorden choca con la A y sale ordenado.'],
  ['al-margen','s3',0,'Al margen','AlMargen','Material','2D','Nuestro propio texto, subrayado, y los agentes en vivo.'],
@@ -58,10 +62,10 @@ if (process.argv[1] && process.argv[1].endsWith('canvas.mjs')) {
   fs.writeFileSync(`project/${f}-movil.dc.html`, doc(t + ' · celular', head, css, d.html, js, 390, H[`${pg}@390`] || 9000));
   console.log(f, d.html.length + css.length + js.length);
  }
- // ---- portada: las diez nuevas, las cinco primeras, su origen y el material gráfico ----
+ // ---- portada: las tres nuevas, las tres que quedaron y el material gráfico ----
  const MIN = fs.existsSync('miniaturas.json') ? JSON.parse(fs.readFileSync('miniaturas.json', 'utf8')) : {};
  const tapa = (pg, n) => MIN[pg] ? `<img src="${MIN[pg]}" alt="">` : (n ? `<span class="nn">${n}</span>` : '');
- const tiles = (cual) => P.filter(cual).map(([pg, , n, nom, f, , , idea]) => `<a class="t" href="${f}.dc.html"><div class="im" aria-hidden="true">${tapa(pg, n)}</div><div class="tx"><p class="mt">${n || 'El origen'}</p><h3>${nom}</h3><p>${idea}</p></div></a>`).join('\n');
+ const tiles = (cual) => P.filter(cual).map(([pg, , n, nom, f, , , idea]) => `<a class="t" href="${f}.dc.html"><div class="im" aria-hidden="true">${tapa(pg, n)}</div><div class="tx"><p class="mt">${n}</p><h3>${nom}</h3><p>${idea}</p></div></a>`).join('\n');
  const material = P.filter((p) => p[5] === 'Material').map(([pg, , , nom, f, , tec, idea]) => `<a class="t" href="${f}.dc.html"><div class="im" aria-hidden="true">${tapa(pg)}</div><h3>${nom}${tec === '3D' ? ' (3D)' : ''}</h3><p>${idea}</p></a>`).join('\n');
  const mainCss = `*{box-sizing:border-box;margin:0;padding:0}body{background:#F3F1EC;color:#111113;font:400 17px/1.5 Manrope,system-ui,sans-serif}
 .w{max-width:1280px;margin:0 auto;padding:0 48px}.logo{height:22px;width:auto;display:block}
@@ -83,30 +87,30 @@ if (process.argv[1] && process.argv[1].endsWith('canvas.mjs')) {
 .pe{padding:72px 0 88px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}.pe h2{grid-column:1/5;font-weight:300;font-size:32px;letter-spacing:-.02em;line-height:1.1}.pe ul{grid-column:6/13;list-style:none}.pe li{padding:14px 0;border-top:1px solid #D9D5CA}
 @media(max-width:860px){.w{padding:0 20px}.hero{padding:72px 0 64px}.hero h1,.hero .ld,.hero .ix{grid-column:1/-1}.hero h1{font-size:52px}.gr,.gr.g3{grid-template-columns:1fr;gap:48px}.mg{padding:80px 0}.mg h2{font-size:40px}.mg .ch{grid-template-columns:repeat(2,minmax(0,1fr))}.rg{padding:80px 0}.rg h2{font-size:40px}.rg ul{grid-template-columns:1fr}.pe h2,.pe ul{grid-column:1/-1}.nn{font-size:88px}}`;
  const mainBody = `<div>
-<div class="w"><header class="top">${logo('#111113', '#E0432B')}<span>Landing · Familia Trazo · 21 de diciembre de 2026</span></header>
-<section class="hero"><h1>Quince landings<br>a partir de Trazo.</h1><p class="ld">De las trece quedó una, por fluida, simple y elegante. Estas parten de su espíritu: una línea que acompaña la lectura y no distrae. Primero van las diez nuevas; cada una tiene su propia estructura, su peso de línea y su gesto, de la portada al pie.</p><p class="ix">Cada landing tiene su página en este canvas, con escritorio y celular lado a lado. Toca una para recorrerla. Las demás propuestas siguen acá, completas.</p></section>
-<h2 class="sb">Las diez nuevas</h2>
-<div class="gr">
-${tiles((p) => p[2] > 5)}
-</div>
-<h2 class="sb">Las cinco primeras, y su origen</h2>
+<div class="w"><header class="top">${logo('#111113', '#E0432B')}<span>Landing · Familia Trazo · 28 de diciembre de 2026</span></header>
+<section class="hero"><h1>Seis landings,<br>una sola línea.</h1><p class="ld">Quedaron Hilo, Trazo y Cauce. Las tres hacen lo mismo: una línea continua baja contigo desde la portada, parte en desorden y termina en la A. A la par, Eco y Ángulo siguen por ahí, cada una con otra manera de contar cómo se ordena el trabajo.</p><p class="ix">Cada landing tiene su página en este canvas, con escritorio y celular lado a lado. Toca una para recorrerla. Las demás propuestas siguen acá, completas, como material gráfico.</p></section>
+<h2 class="sb">Las tres nuevas</h2>
 <div class="gr g3">
-${tiles((p) => p[5] === 'Origen' || (p[2] && p[2] < 6))}
+${tiles((p) => p[2] > 3)}
+</div>
+<h2 class="sb">Las tres que quedaron</h2>
+<div class="gr g3">
+${tiles((p) => p[2] && p[2] < 4)}
 </div></div>
-<section class="rg"><div class="w"><h2>El espíritu de Trazo, en todas.</h2><ul>
+<section class="rg"><div class="w"><h2>Lo que comparten las seis.</h2><ul>
 <li><b>Fluida</b><span>El movimiento sigue a la lectura: avanza al bajar, llega un poco después y nunca apura.</span></li>
 <li><b>Acompaña</b><span>La línea señala lo que se está diciendo. Ordena, automatiza, crece: se entiende sin explicarlo.</span></li>
 <li><b>Simple</b><span>Una sola idea por página, una letra, mucho aire. El bermellón se guarda para lo que importa.</span></li>
 <li><b>No distrae</b><span>Nada pasa por encima del texto chico. La A aparece como gesto una sola vez, al final.</span></li>
 </ul></div></section>
-<div class="w"><section class="mg"><h2>Material gráfico.</h2><p>Las otras doce salen de la carrera, pero quedan enteras y a mano: sus dibujos, escenas y animaciones sirven para redes, presentaciones o piezas sueltas.</p><div class="ch">
+<div class="w"><section class="mg"><h2>Material gráfico.</h2><p>Las otras veintiséis salen de la carrera, pero quedan enteras y a mano: sus dibujos, escenas y animaciones sirven para redes, presentaciones o piezas sueltas.</p><div class="ch">
 ${material}
 </div></section></div>
 <div class="w"><section class="pe"><h2>Pendiente antes de llevar una al sitio</h2><ul>
 <li>Dominio y correo definitivos, y la herramienta real para agendar 30 minutos.</li>
 <li>Eslogan: Software Factory Legal o Legal Automation. Primero la estética, después el texto.</li>
 <li>Confirmar que «Pagas cuando el sistema ya funciona en tu equipo» calza con el cobro real.</li>
-<li>Elegir una de las quince, o qué partes de cada una se juntan.</li>
+<li>Elegir una de las seis, o qué partes de cada una se juntan.</li>
 </ul></section></div>
 </div>`;
  fs.writeFileSync('project/Main.dc.html', doc('Macte · Landing, segunda selección', '', mainCss, mainBody, 'class Component extends DCLogic{renderVals(){return {}}}', 1440, H['main@1440'] || 3400));

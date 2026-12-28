@@ -1,6 +1,6 @@
 # Macte: selección de landings
 
-Quince landings hechas a partir de **Trazo**: cinco primeras y diez nuevas. En la segunda vuelta hubo 13 propuestas, armadas con lo que se rescató en la reunión del 17 de diciembre de 2026 (Ignacio y Mauro); de esas quedó Trazo, por fluida, simple y elegante, con una animación que acompaña y no distrae. Las otras 12 salen de la carrera pero no se borran: quedan como material gráfico. Todavía no hay una elegida.
+Seis landings siguen en carrera: **Hilo**, **Trazo** y **Cauce**, que quedaron de las rondas anteriores, y tres nuevas que continúan su línea: **A la par**, **Eco** y **Ángulo**. Todo parte de lo que se acordó en la reunión del 17 de diciembre de 2026 (Ignacio y Mauro). Las otras 26 propuestas no se borran: quedan como material gráfico. Todavía no hay una elegida.
 
 El estándar es el de un estudio como Moving Brands o Dana Kipp Design: una sola idea por propuesta, llevada con rigor de la portada al pie, con oficio en cada detalle.
 
@@ -11,40 +11,46 @@ El estándar es el de un estudio como Moving Brands o Dana Kipp Design: una sola
 
 Las páginas funcionan sin servidor; con internet cargan Manrope.
 
-## Las quince
+## Las seis
 
-De la 1 a la 5 son la primera tanda; de la 6 a la 15, la segunda. En las diez nuevas cada una tiene su propia estructura de página, su peso de línea y su gesto, para que no se parezcan entre sí.
+Las tres primeras son las que quedaron el 28 de diciembre de 2026. Las otras tres siguen esa misma línea: un trazo delgado y continuo que baja por toda la página, parte en desorden y termina en la A.
 
 | N.º | Nombre | Archivo | Título | La línea |
 |---|---|---|---|---|
 | 1 | Hilo | `src/s18.mjs` | Sigue el hilo. | Un hilo bermellón que subraya la palabra que importa en cada frase. Sin dibujos: la letra es la imagen. |
-| 2 | Horizonte | `src/s19.mjs` | Del ruido a la calma. | Una línea horizontal de borde a borde: ruido, hojas, pulso, firma. La A se levanta del horizonte. |
-| 3 | Pliegue | `src/s20.mjs` | De una hoja, un sistema. | La línea dibuja papel que se pliega al bajar. La hoja doblada, de frente, es la A. Proyección propia en SVG, sin librería 3D. |
-| 4 | Cauce | `src/s21.mjs` | Todo encuentra su cauce. | De noche. Muchas líneas enredadas bajan por un solo cauce, se abren en tres y en dos, y terminan en una. |
-| 5 | Pluma | `src/s22.mjs` | Con buena letra. | Caligrafía: la línea engorda al bajar y se afina al subir. Planas, sello, firma y la A en dos trazos. |
-| 6 | Renglón | `src/s23.mjs` | Entre líneas. | La página entera está rayada y las líneas se abren alrededor de cada texto. Con el mouse también se separan. |
-| 7 | Cuerda | `src/s24.mjs` | Afinado a tu equipo. | De noche. Catorce cuerdas, de gruesa a fina, cortadas para dejar pasar el texto. Sueltas en el problema, tensas después; vibran con el mouse. |
-| 8 | Relieve | `src/s25.mjs` | Conocer el terreno. | Un mapa de curvas de nivel, vivo, que rodea cada texto como una isla. Un camino punteado bermellón lo cruza de la portada al pie. |
-| 9 | Molde | `src/s26.mjs` | Cortado a tu medida. | La mesa de un sastre: moldes de papel, huincha de medir al costado, una chaqueta a medio hilvanar, puntadas y tijera. |
-| 10 | Fiel | `src/s27.mjs` | En su justa medida. | Una balanza reducida a una línea, planos y círculos. El fiel es la aguja que marca el equilibrio. La única que trabaja con masas y no con trazos. |
-| 11 | Sello | `src/s28.mjs` | Con sello propio. | Guilloché, el dibujo de seguridad de billetes, acciones y escrituras: rosetas, orlas y marcos. Toda la página va al centro, como un certificado. |
-| 12 | Nudo | `src/s29.mjs` | Se desata. | Una cuerda negra y gruesa con un nudo que se suelta al bajar. Los cruces pasan por encima y por debajo de verdad. |
-| 13 | Signo | `src/s30.mjs` | Punto y aparte. | Pantalla partida: a la izquierda, sobre negro, un signo de puntuación enorme que se transforma en el siguiente; a la derecha, el texto, tranquilo. |
-| 14 | Mesa | `src/s31.mjs` | Despejar la mesa. | Un escritorio visto de frente, en distintos momentos del día. La cubierta es la línea y todo se apoya en ella. La más cercana a Trazo por su ilustración. |
-| 15 | Capas | `src/s32.mjs` | Una cosa a la vez. | La página es una pila de hojas: cada una sube, cubre a la anterior y deja a la vista solo su canto. Letra enorme y dibujos hechos solo con rectas. |
+| 2 | Trazo | `src/s36.mjs` | Del enredo, una línea. | El origen de la familia. Un solo trazo bermellón que se dibuja al bajar: la pila de papeles, el ciclo, la casa, las hojas, la firma y la A. Los dibujos y el ritmo vienen de `s9.mjs`; `s36.mjs` pone el color, el grosor y cinco uniones más suaves. |
+| 3 | Cauce | `src/s21.mjs` | Todo encuentra su cauce. | De noche. Muchas líneas enredadas bajan por un solo cauce, se abren en tres y en dos, y terminan en una. |
+| 4 | A la par | `src/s33.mjs` | A la par de tu equipo. | Dos líneas: la negra es el equipo y la bermellón, el sistema. Se encuentran en la portada, bajan juntas y cada una traza un lado de la A. |
+| 5 | Eco | `src/s34.mjs` | Que se repita solo. | De noche. Una línea bermellón va adelante y 24 la repiten con un poco de retraso (16 en celular). Repetida, la silueta de una carpeta se vuelve volumen. |
+| 6 | Ángulo | `src/s35.mjs` | Desde otro ángulo. | Un móvil de alambre con su sombra. Cada figura es una línea en el espacio: de lado es un enredo y al girar se lee. Proyección propia en canvas, sin librería 3D. |
 
-Lo que comparten está en `src/trazo-base.mjs`: la grilla, la letra y el motor de movimiento (`seguir`, `figura`, `latir` y, para una sola línea en toda la página, `recorrer`; para las diez nuevas, `mosaico`, `cuadro`, `lineas`, `raton` y `fijar`). Reglas de la familia:
+Lo que comparten está en `src/trazo-base.mjs`: la grilla, la letra y el motor de movimiento (`seguir`, `figura`, `latir` y, para una sola línea en toda la página, `recorrer`; para las que dibujan en canvas, `mosaico`, `cuadro`, `lineas`, `raton` y `fijar`). Reglas de la familia:
 
 - La animación sigue a la lectura: avanza con el scroll, suavizada, y no se adelanta al texto.
 - Nada se dibuja encima del texto chico.
 - Una idea de línea por página. La A como gesto, una sola vez y al final.
 - El bermellón se guarda para la A y para lo que dirige la atención.
 
-## El origen y el material gráfico
+## El material gráfico
+
+Salen de la carrera pero no se borran. Las catorce primeras son de la familia Trazo; las otras doce, de la segunda vuelta.
 
 | Nombre | Archivo | La idea |
 |---|---|---|
-| **Trazo** (el origen) | `src/s9.mjs` | Ilustración a trazo continuo que se dibuja sola: la mesa de un equipo legal, el flujo y la A. La otra tendencia que nombró Ignacio frente al 3D. |
+| Trazo negro | `src/s9.mjs` | «Del enredo, una línea.» La primera Trazo, con la línea en negro y el color solo en la A final. De aquí hereda la versión elegida: no se puede borrar. |
+| Horizonte | `src/s19.mjs` | «Del ruido a la calma.» Una línea horizontal de borde a borde: ruido, hojas, pulso, firma. La A se levanta del horizonte. |
+| Pliegue | `src/s20.mjs` | «De una hoja, un sistema.» La línea dibuja papel que se pliega al bajar. La hoja doblada, de frente, es la A. Proyección propia en SVG, sin librería 3D. |
+| Pluma | `src/s22.mjs` | «Con buena letra.» Caligrafía: la línea engorda al bajar y se afina al subir. Planas, sello, firma y la A en dos trazos. |
+| Renglón | `src/s23.mjs` | «Entre líneas.» La página entera está rayada y las líneas se abren alrededor de cada texto. Con el mouse también se separan. |
+| Cuerda | `src/s24.mjs` | «Afinado a tu equipo.» De noche. Catorce cuerdas, de gruesa a fina, cortadas para dejar pasar el texto. Sueltas en el problema, tensas después; vibran con el mouse. |
+| Relieve | `src/s25.mjs` | «Conocer el terreno.» Un mapa de curvas de nivel, vivo, que rodea cada texto como una isla. Un camino punteado bermellón lo cruza de la portada al pie. |
+| Molde | `src/s26.mjs` | «Cortado a tu medida.» La mesa de un sastre: moldes de papel, huincha de medir al costado, una chaqueta a medio hilvanar, puntadas y tijera. |
+| Fiel | `src/s27.mjs` | «En su justa medida.» Una balanza reducida a una línea, planos y círculos. El fiel es la aguja que marca el equilibrio. La única que trabaja con masas y no con trazos. |
+| Sello | `src/s28.mjs` | «Con sello propio.» Guilloché, el dibujo de seguridad de billetes, acciones y escrituras: rosetas, orlas y marcos. Toda la página va al centro, como un certificado. |
+| Nudo | `src/s29.mjs` | «Se desata.» Una cuerda negra y gruesa con un nudo que se suelta al bajar. Los cruces pasan por encima y por debajo de verdad. |
+| Signo | `src/s30.mjs` | «Punto y aparte.» Pantalla partida: a la izquierda, sobre negro, un signo de puntuación enorme que se transforma en el siguiente; a la derecha, el texto, tranquilo. |
+| Mesa | `src/s31.mjs` | «Despejar la mesa.» Un escritorio visto de frente, en distintos momentos del día. La cubierta es la línea y todo se apoya en ella. La más cercana a Trazo por su ilustración. |
+| Capas | `src/s32.mjs` | «Una cosa a la vez.» La página es una pila de hojas: cada una sube, cubre a la anterior y deja a la vista solo su canto. Letra enorme y dibujos hechos solo con rectas. |
 | Telón | `src/s1.mjs` | Portada de Escenario: trazos sueltos que se ordenan en la A. Fondo negro. Los «libros» de Escenario en estudios de títulos y el cierre «se repite en tu equipo» de Pliego de día. |
 | Prisma | `src/s2.mjs` | El prisma de Corriente: el desorden choca con la A y sale ordenado. Casos de Corriente y laberinto de cierre. |
 | Al margen | `src/s3.mjs` | Subrayado sobre nuestro propio texto y los agentes de En vivo: cada A lee, redacta o revisa. |
@@ -134,5 +140,5 @@ Cada `src/sN.mjs` exporta `{css, html, js}`, igual que las propuestas de `../pro
 - Dominio y correo definitivos (hoy `contacto@lex-ai.cl`) y la herramienta real para agendar 30 minutos.
 - Eslogan: Software Factory Legal o Legal Automation. Hoy dice «Software legal a la medida». Primero se define la estética, después el texto.
 - Confirmar que «Pagas cuando el sistema ya funciona en tu equipo» calza con el cobro real.
-- Elegir una de las quince, o qué partes de cada una se juntan.
+- Elegir una de las seis, o qué partes de cada una se juntan.
 - Los títulos de portada son borradores, distintos en cada una para poder compararlos.

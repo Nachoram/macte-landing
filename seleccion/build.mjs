@@ -1,8 +1,9 @@
 // Genera una página por propuesta (<nombre>.html) y el visor (index.html). Uso: node build.mjs
 import fs from 'fs'; import {CSS} from '../propuestas/src/base.mjs';
-// Las quince de la familia Trazo, la que les dio origen y el resto, que queda como material gráfico
-const D=[['hilo','s18','1 · Hilo'],['horizonte','s19','2 · Horizonte'],['pliegue','s20','3 · Pliegue'],['cauce','s21','4 · Cauce'],['pluma','s22','5 · Pluma'],['renglon','s23','6 · Renglón','Nuevas'],['cuerda','s24','7 · Cuerda'],['relieve','s25','8 · Relieve'],['molde','s26','9 · Molde'],['fiel','s27','10 · Fiel'],['sello','s28','11 · Sello'],['nudo','s29','12 · Nudo'],['signo','s30','13 · Signo'],['mesa','s31','14 · Mesa'],['capas','s32','15 · Capas'],['trazo','s9','Trazo, el origen','Origen'],
- ['telon','s1','Telón','Material gráfico'],['prisma','s2','Prisma'],['al-margen','s3','Al margen'],['hojas','s6','Hojas (3D)'],['cotas','s10','Cotas'],['lente','s11','Lente'],['armado','s12','Armado'],['manifiesto','s13','Manifiesto'],['punto','s14','Punto'],['corte','s15','Corte'],['taller','s16','Taller (3D)'],['umbral','s17','Umbral (3D)']];
+// Las seis de la familia Trazo que siguen en carrera; el resto queda completo, como material gráfico
+const D=[['hilo','s18','1 · Hilo'],['trazo-bermellon','s36','2 · Trazo'],['cauce','s21','3 · Cauce'],['a-la-par','s33','4 · A la par','Nuevas'],['eco','s34','5 · Eco'],['angulo','s35','6 · Ángulo'],
+ ['trazo','s9','Trazo negro','Material gráfico'],['horizonte','s19','Horizonte'],['pliegue','s20','Pliegue'],['pluma','s22','Pluma'],['renglon','s23','Renglón'],['cuerda','s24','Cuerda'],['relieve','s25','Relieve'],['molde','s26','Molde'],['fiel','s27','Fiel'],['sello','s28','Sello'],['nudo','s29','Nudo'],['signo','s30','Signo'],['mesa','s31','Mesa'],['capas','s32','Capas'],
+ ['telon','s1','Telón'],['prisma','s2','Prisma'],['al-margen','s3','Al margen'],['hojas','s6','Hojas (3D)'],['cotas','s10','Cotas'],['lente','s11','Lente'],['armado','s12','Armado'],['manifiesto','s13','Manifiesto'],['punto','s14','Punto'],['corte','s15','Corte'],['taller','s16','Taller (3D)'],['umbral','s17','Umbral (3D)']];
 const F='<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&display=swap">';
 // dentro del visor los enlaces externos (correo, WhatsApp) no navegan; abiertas solas, sí
 const guardia="if(window.top!==window.self)document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&!a.getAttribute('href').startsWith('#'))e.preventDefault()},true);";
@@ -19,7 +20,7 @@ for(const [f,m,t,g] of D){
  listas.push([f,t,g]); console.log(f,b.length,d.css.length,js.length);
 }
 if(solo.length)process.exit(0);
-const desc='Visor de las quince landings de Macte hechas a partir de Trazo, más Trazo y las otras doce propuestas, que quedan como material gráfico. Se elige una arriba y se recorre completa, en tamaño de escritorio o de celular.';
+const desc='Visor de las seis landings de Macte que siguen en carrera, Hilo, Trazo, Cauce, A la par, Eco y Ángulo, más las otras propuestas, que quedan como material gráfico. Se elige una arriba y se recorre completa, en tamaño de escritorio o de celular.';
 fs.writeFileSync('index.html',`<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Macte: selección de propuestas</title><meta name="claude:search" content="${desc}"><meta name="viewport" content="width=device-width, initial-scale=1">${F}
 <style>*{box-sizing:border-box}html,body{margin:0;height:100%}body{display:flex;flex-direction:column;background:#E6E3DA;font:400 16px/1.3 Manrope,system-ui,sans-serif;color:#111113}
 header{display:flex;gap:8px 20px;align-items:center;justify-content:space-between;background:#111113;color:#F3F1EC;padding:8px 12px}

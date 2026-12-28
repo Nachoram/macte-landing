@@ -1,0 +1,12 @@
+Familia Trazo · «Desde otro ángulo.»
+
+Un móvil de alambre que cuelga de la página, con su sombra en el muro. Cada figura es una sola línea en el espacio: de lado es un enredo y de frente se lee. El alambre tiene el mismo grosor de principio a fin; la profundidad la da la sombra.
+
+- Portada: una hoja escrita que cada tanto da la vuelta. También gira un poco cuando pasa el mouse, y vuelve a quedar de frente.
+- Problema: el enredo. Solución: ese mismo alambre, de frente, es un estante de archivadores.
+- Etapas: de una varilla cuelgan el mapa del proceso, el correo y una planta.
+- Casos: la casa y la tarjeta.
+- Decide: una pluma, y de ella sale la firma.
+- Cierre: la A cuelga de canto, como una línea más, y gira hasta quedar de frente.
+
+El giro se calcula en la página, sin librería 3D.

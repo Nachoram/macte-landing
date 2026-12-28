@@ -6,7 +6,7 @@
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 7007,
+      "h": 5466,
       "title": "Portada",
       "page": "portada",
       "expand": "fill",
@@ -31,42 +31,23 @@
       "page": "hilo",
       "is_interactive": true
     },
-    "Horizonte.dc.html": {
+    "TrazoBermellon.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 6393,
-      "title": "2 · Horizonte · escritorio",
-      "page": "horizonte",
+      "h": 5138,
+      "title": "2 · Trazo · escritorio",
+      "page": "trazo-bermellon",
       "expand": "fill",
       "is_interactive": true
     },
-    "Horizonte-movil.dc.html": {
+    "TrazoBermellon-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 6736,
-      "title": "2 · Horizonte · celular",
-      "page": "horizonte",
-      "is_interactive": true
-    },
-    "Pliegue.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 5660,
-      "title": "3 · Pliegue · escritorio",
-      "page": "pliegue",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Pliegue-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7159,
-      "title": "3 · Pliegue · celular",
-      "page": "pliegue",
+      "h": 6831,
+      "title": "2 · Trazo · celular",
+      "page": "trazo-bermellon",
       "is_interactive": true
     },
     "Cauce.dc.html": {
@@ -74,7 +55,7 @@
       "y": 0,
       "w": 1440,
       "h": 5402,
-      "title": "4 · Cauce · escritorio",
+      "title": "3 · Cauce · escritorio",
       "page": "cauce",
       "expand": "fill",
       "is_interactive": true
@@ -84,217 +65,65 @@
       "y": 0,
       "w": 390,
       "h": 5167,
-      "title": "4 · Cauce · celular",
+      "title": "3 · Cauce · celular",
       "page": "cauce",
       "is_interactive": true
     },
-    "Pluma.dc.html": {
+    "ALaPar.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 6191,
-      "title": "5 · Pluma · escritorio",
-      "page": "pluma",
+      "h": 5342,
+      "title": "4 · A la par · escritorio",
+      "page": "a-la-par",
       "expand": "fill",
       "is_interactive": true
     },
-    "Pluma-movil.dc.html": {
+    "ALaPar-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 6667,
-      "title": "5 · Pluma · celular",
-      "page": "pluma",
+      "h": 6832,
+      "title": "4 · A la par · celular",
+      "page": "a-la-par",
       "is_interactive": true
     },
-    "Renglon.dc.html": {
+    "Eco.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 6748,
-      "title": "6 · Renglón · escritorio",
-      "page": "renglon",
+      "h": 5842,
+      "title": "5 · Eco · escritorio",
+      "page": "eco",
       "expand": "fill",
       "is_interactive": true
     },
-    "Renglon-movil.dc.html": {
+    "Eco-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 6038,
-      "title": "6 · Renglón · celular",
-      "page": "renglon",
+      "h": 6190,
+      "title": "5 · Eco · celular",
+      "page": "eco",
       "is_interactive": true
     },
-    "Cuerda.dc.html": {
+    "Angulo.dc.html": {
       "x": 0,
       "y": 0,
       "w": 1440,
-      "h": 7970,
-      "title": "7 · Cuerda · escritorio",
-      "page": "cuerda",
+      "h": 5829,
+      "title": "6 · Ángulo · escritorio",
+      "page": "angulo",
       "expand": "fill",
       "is_interactive": true
     },
-    "Cuerda-movil.dc.html": {
+    "Angulo-movil.dc.html": {
       "x": 1520,
       "y": 0,
       "w": 390,
-      "h": 6598,
-      "title": "7 · Cuerda · celular",
-      "page": "cuerda",
-      "is_interactive": true
-    },
-    "Relieve.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 6462,
-      "title": "8 · Relieve · escritorio",
-      "page": "relieve",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Relieve-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 6964,
-      "title": "8 · Relieve · celular",
-      "page": "relieve",
-      "is_interactive": true
-    },
-    "Molde.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7306,
-      "title": "9 · Molde · escritorio",
-      "page": "molde",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Molde-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7993,
-      "title": "9 · Molde · celular",
-      "page": "molde",
-      "is_interactive": true
-    },
-    "Fiel.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7907,
-      "title": "10 · Fiel · escritorio",
-      "page": "fiel",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Fiel-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7735,
-      "title": "10 · Fiel · celular",
-      "page": "fiel",
-      "is_interactive": true
-    },
-    "Sello.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7898,
-      "title": "11 · Sello · escritorio",
-      "page": "sello",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Sello-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7165,
-      "title": "11 · Sello · celular",
-      "page": "sello",
-      "is_interactive": true
-    },
-    "Nudo.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7932,
-      "title": "12 · Nudo · escritorio",
-      "page": "nudo",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Nudo-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7602,
-      "title": "12 · Nudo · celular",
-      "page": "nudo",
-      "is_interactive": true
-    },
-    "Signo.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7821,
-      "title": "13 · Signo · escritorio",
-      "page": "signo",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Signo-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7812,
-      "title": "13 · Signo · celular",
-      "page": "signo",
-      "is_interactive": true
-    },
-    "Mesa.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7281,
-      "title": "14 · Mesa · escritorio",
-      "page": "mesa",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Mesa-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7810,
-      "title": "14 · Mesa · celular",
-      "page": "mesa",
-      "is_interactive": true
-    },
-    "Capas.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 7986,
-      "title": "15 · Capas · escritorio",
-      "page": "capas",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Capas-movil.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 390,
-      "h": 7664,
-      "title": "15 · Capas · celular",
-      "page": "capas",
+      "h": 7704,
+      "title": "6 · Ángulo · celular",
+      "page": "angulo",
       "is_interactive": true
     },
     "Trazo.dc.html": {
@@ -302,7 +131,7 @@
       "y": 0,
       "w": 1440,
       "h": 5138,
-      "title": "Origen · Trazo · escritorio",
+      "title": "Material · Trazo negro · escritorio",
       "page": "trazo",
       "expand": "fill",
       "is_interactive": true
@@ -312,8 +141,255 @@
       "y": 0,
       "w": 390,
       "h": 6831,
-      "title": "Origen · Trazo · celular",
+      "title": "Material · Trazo negro · celular",
       "page": "trazo",
+      "is_interactive": true
+    },
+    "Horizonte.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6393,
+      "title": "Material · Horizonte · escritorio",
+      "page": "horizonte",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Horizonte-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6736,
+      "title": "Material · Horizonte · celular",
+      "page": "horizonte",
+      "is_interactive": true
+    },
+    "Pliegue.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5660,
+      "title": "Material · Pliegue · escritorio",
+      "page": "pliegue",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Pliegue-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7159,
+      "title": "Material · Pliegue · celular",
+      "page": "pliegue",
+      "is_interactive": true
+    },
+    "Pluma.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6191,
+      "title": "Material · Pluma · escritorio",
+      "page": "pluma",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Pluma-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6667,
+      "title": "Material · Pluma · celular",
+      "page": "pluma",
+      "is_interactive": true
+    },
+    "Renglon.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6748,
+      "title": "Material · Renglón · escritorio",
+      "page": "renglon",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Renglon-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6038,
+      "title": "Material · Renglón · celular",
+      "page": "renglon",
+      "is_interactive": true
+    },
+    "Cuerda.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7970,
+      "title": "Material · Cuerda · escritorio",
+      "page": "cuerda",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Cuerda-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6598,
+      "title": "Material · Cuerda · celular",
+      "page": "cuerda",
+      "is_interactive": true
+    },
+    "Relieve.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6462,
+      "title": "Material · Relieve · escritorio",
+      "page": "relieve",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Relieve-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 6964,
+      "title": "Material · Relieve · celular",
+      "page": "relieve",
+      "is_interactive": true
+    },
+    "Molde.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7306,
+      "title": "Material · Molde · escritorio",
+      "page": "molde",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Molde-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7993,
+      "title": "Material · Molde · celular",
+      "page": "molde",
+      "is_interactive": true
+    },
+    "Fiel.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7907,
+      "title": "Material · Fiel · escritorio",
+      "page": "fiel",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Fiel-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7735,
+      "title": "Material · Fiel · celular",
+      "page": "fiel",
+      "is_interactive": true
+    },
+    "Sello.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7898,
+      "title": "Material · Sello · escritorio",
+      "page": "sello",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Sello-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7165,
+      "title": "Material · Sello · celular",
+      "page": "sello",
+      "is_interactive": true
+    },
+    "Nudo.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7932,
+      "title": "Material · Nudo · escritorio",
+      "page": "nudo",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Nudo-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7602,
+      "title": "Material · Nudo · celular",
+      "page": "nudo",
+      "is_interactive": true
+    },
+    "Signo.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7821,
+      "title": "Material · Signo · escritorio",
+      "page": "signo",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Signo-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7812,
+      "title": "Material · Signo · celular",
+      "page": "signo",
+      "is_interactive": true
+    },
+    "Mesa.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7281,
+      "title": "Material · Mesa · escritorio",
+      "page": "mesa",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Mesa-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7810,
+      "title": "Material · Mesa · celular",
+      "page": "mesa",
+      "is_interactive": true
+    },
+    "Capas.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 7986,
+      "title": "Material · Capas · escritorio",
+      "page": "capas",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Capas-movil.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 390,
+      "h": 7664,
+      "title": "Material · Capas · celular",
+      "page": "capas",
       "is_interactive": true
     },
     "Telon.dc.html": {
@@ -611,7 +687,15 @@
     "t_mesa",
     "n_mesa",
     "t_capas",
-    "n_capas"
+    "n_capas",
+    "t_a-la-par",
+    "n_a-la-par",
+    "t_eco",
+    "n_eco",
+    "t_angulo",
+    "n_angulo",
+    "t_trazo-bermellon",
+    "n_trazo-bermellon"
   ],
   "notes": {
     "n_al-margen": {
@@ -717,7 +801,7 @@
       "x": 1990,
       "y": 0,
       "w": 380,
-      "text": "El origen · 2D · «Del enredo, una línea.»\n\nUn solo trazo recorre la página. Empieza como un ovillo junto al titular y se desenreda al bajar. En el camino dibuja la pila de papeles, la resma ordenada, el ciclo, el perfil que sube, la casa con su carpeta, las hojas idénticas y la firma del abogado. Cierra trazando el contorno exacto de la A, que se rellena en bermellón.\n\nEs la tendencia del «trabajo a trazo».",
+      "text": "Familia Trazo · «Del enredo, una línea.»\n\nLa primera Trazo, con la línea en negro. Los mismos dibujos, y el color aparece recién al final, en la A.\n\nLa versión elegida es la bermellón. Esta queda para piezas a una tinta.",
       "size": "m",
       "fill": "gray",
       "page": "trazo"
@@ -830,7 +914,7 @@
     "t_trazo": {
       "x": 0,
       "y": -320,
-      "text": "Origen · Trazo",
+      "text": "Material · Trazo negro",
       "kind": "title1",
       "maxW": 1910,
       "page": "trazo"
@@ -863,7 +947,7 @@
     "t_horizonte": {
       "x": 0,
       "y": -320,
-      "text": "2 · Horizonte",
+      "text": "Material · Horizonte",
       "kind": "title1",
       "maxW": 1910,
       "page": "horizonte"
@@ -874,13 +958,13 @@
       "w": 380,
       "text": "Familia Trazo · «Del ruido a la calma.»\n\nLa línea nunca deja de ser horizontal: cruza la pantalla de borde a borde en cada sección. Todo va centrado.\n\n- Portada: ruido a la izquierda, calma a la derecha. Al bajar, la calma avanza.\n- Problema: se levantan hojas, todas distintas. Solución: las mismas, parejas.\n- Etapas: el pulso se ordena, se repite igual y crece sin cambiar de ritmo.\n- Títulos: a la cadena le falta una pieza y se completa, en bermellón. Fraude: muchas causas iguales.\n- Decide: sobre la línea en calma, una firma.\n- Cierre: la A se levanta del horizonte.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "horizonte"
     },
     "t_pliegue": {
       "x": 0,
       "y": -320,
-      "text": "3 · Pliegue",
+      "text": "Material · Pliegue",
       "kind": "title1",
       "maxW": 1910,
       "page": "pliegue"
@@ -891,13 +975,13 @@
       "w": 380,
       "text": "Familia Trazo · «De una hoja, un sistema.»\n\nLa línea dibuja papel, y el papel se pliega mientras se lee. Es la que más se parece al trabajo de un estudio.\n\n- Portada: una hoja escrita empieza a doblarse.\n- Problema: las hojas caen y se amontonan. Solución: una hoja se pliega en bandeja y las recibe.\n- Etapas: la resma se empareja, el mismo pliegue se repite, el pliegue crece.\n- Títulos: la carpeta que recibe la hoja que faltaba. Fraude: un fuelle de caras iguales.\n- Decide: la firma sobre la hoja.\n- Cierre: la hoja doblada gira hasta quedar de frente y es la A, con su ángulo exacto.\n\nSon polígonos proyectados a mano: no usa librería 3D.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "pliegue"
     },
     "t_cauce": {
       "x": 0,
       "y": -320,
-      "text": "4 · Cauce",
+      "text": "3 · Cauce",
       "kind": "title1",
       "maxW": 1910,
       "page": "cauce"
@@ -914,7 +998,7 @@
     "t_pluma": {
       "x": 0,
       "y": -320,
-      "text": "5 · Pluma",
+      "text": "Material · Pluma",
       "kind": "title1",
       "maxW": 1910,
       "page": "pluma"
@@ -925,13 +1009,13 @@
       "w": 380,
       "text": "Familia Trazo · «Con buena letra.»\n\nLa misma línea, con mano: engorda al bajar y se afina al subir, como la letra inglesa. Toda la inclinación sale de la A (25,2°).\n\n- Portada: una rúbrica que entra suelta y se calma.\n- Problema: tres renglones de escritura apurada. Solución: un solo gesto limpio.\n- Etapas: tres planas de caligrafía. Los palotes se emparejan, el mismo óvalo se repite, los óvalos crecen.\n- Títulos: el rosetón de un sello, de un solo trazo. Fraude: el mismo § muchas veces.\n- Decide: la firma, grande.\n- Cierre: la A de la marca en dos trazos, uno que sube y otro que baja.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "pluma"
     },
     "t_renglon": {
       "x": 0,
       "y": -320,
-      "text": "6 · Renglón",
+      "text": "Material · Renglón",
       "kind": "title1",
       "maxW": 1910,
       "page": "renglon"
@@ -942,13 +1026,13 @@
       "w": 380,
       "text": "Familia Trazo · «Entre líneas.»\n\nLa página entera está rayada y las líneas se abren alrededor de cada texto. Con el mouse también se separan.\n\n- Portada: los renglones se apartan y dejan ver el título.\n- Problema: tiemblan, cada uno por su lado. Solución: quedan rectos.\n- Etapas: se juntan, laten todos iguales, crecen.\n- Con el mouse, las líneas se abren a su paso.\n- Cierre: se levantan como una carpa sobre la A.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "renglon"
     },
     "t_cuerda": {
       "x": 0,
       "y": -320,
-      "text": "7 · Cuerda",
+      "text": "Material · Cuerda",
       "kind": "title1",
       "maxW": 1910,
       "page": "cuerda"
@@ -957,15 +1041,15 @@
       "x": 1990,
       "y": 0,
       "w": 380,
-      "text": "Familia Trazo · «Afinado a tu equipo.»\n\nDe noche. Catorce cuerdas, de gruesa a fina, cortadas para dejar pasar el texto. Sueltas en el problema, tensas después; vibran con el mouse.\n\n- Portada: las cuerdas se tensan alrededor del título.\n- Problema: están flojas. Solución: se afinan.\n- Con el mouse se pulsan y vibran un momento.\n- Con Cauce, una de las dos que van de noche.\n- Cierre: las cuerdas terminan en la A, como en un arpa.",
+      "text": "Familia Trazo · «Afinado a tu equipo.»\n\nDe noche. Catorce cuerdas, de gruesa a fina, cortadas para dejar pasar el texto. Sueltas en el problema, tensas después; vibran con el mouse.\n\n- Portada: las cuerdas se tensan alrededor del título.\n- Problema: están flojas. Solución: se afinan.\n- Con el mouse se pulsan y vibran un momento.\n- También va de noche, como Cauce y Eco.\n- Cierre: las cuerdas terminan en la A, como en un arpa.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "cuerda"
     },
     "t_relieve": {
       "x": 0,
       "y": -320,
-      "text": "8 · Relieve",
+      "text": "Material · Relieve",
       "kind": "title1",
       "maxW": 1910,
       "page": "relieve"
@@ -976,13 +1060,13 @@
       "w": 380,
       "text": "Familia Trazo · «Conocer el terreno.»\n\nUn mapa de curvas de nivel, vivo, que rodea cada texto como una isla. Un camino punteado bermellón lo cruza de la portada al pie.\n\n- Portada: el terreno que vamos a recorrer.\n- Problema: cerros por todos lados. Solución: el terreno se abre.\n- Etapas: una cumbre, tres iguales, una más grande, unidas por el camino.\n- El camino se corta donde hay texto: nunca pasa por encima.\n- Cierre: las curvas toman la forma de la A.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "relieve"
     },
     "t_molde": {
       "x": 0,
       "y": -320,
-      "text": "9 · Molde",
+      "text": "Material · Molde",
       "kind": "title1",
       "maxW": 1910,
       "page": "molde"
@@ -993,13 +1077,13 @@
       "w": 380,
       "text": "Familia Trazo · «Cortado a tu medida.»\n\nLa mesa de un sastre: moldes de papel, huincha de medir al costado, una chaqueta a medio hilvanar, puntadas y tijera.\n\n- Portada: los moldes sueltos de una chaqueta. Al costado, la huincha mide la página.\n- Solución: la misma chaqueta, mitad hilvanada, mitad terminada.\n- Etapas: medir, coser parejo, sacar más tallas del mismo molde.\n- Casos: el puño al que le faltaba un botón, y el molde repetido.\n- Decide: la tijera corta donde el abogado dice.\n- Cierre: la A es la última pinza, cosida.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "molde"
     },
     "t_fiel": {
       "x": 0,
       "y": -320,
-      "text": "10 · Fiel",
+      "text": "Material · Fiel",
       "kind": "title1",
       "maxW": 1910,
       "page": "fiel"
@@ -1010,13 +1094,13 @@
       "w": 380,
       "text": "Familia Trazo · «En su justa medida.»\n\nUna balanza reducida a una línea, planos y círculos. El fiel es la aguja que marca el equilibrio. La única que trabaja con masas y no con trazos.\n\n- Portada: un peso grande inclina la página; al bajar rueda y la nivela.\n- Problema: caen decenas de pesos y la recta cede.\n- Solución: quedan en orden, y la línea, horizontal.\n- Decide: un solo peso, al centro.\n- Cierre: la A es el punto de apoyo.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "fiel"
     },
     "t_sello": {
       "x": 0,
       "y": -320,
-      "text": "11 · Sello",
+      "text": "Material · Sello",
       "kind": "title1",
       "maxW": 1910,
       "page": "sello"
@@ -1027,13 +1111,13 @@
       "w": 380,
       "text": "Familia Trazo · «Con sello propio.»\n\nGuilloché, el dibujo de seguridad de billetes, acciones y escrituras: rosetas, orlas y marcos. Toda la página va al centro, como un certificado.\n\n- Portada: el título adentro de una roseta que gira apenas.\n- Problema: ondas que chocan. Solución: las mismas, en fase.\n- Etapas: tres rosetas, cada una más compleja.\n- Casos: dos certificados con su marco.\n- Decide: la firma y el sello encima.\n- Cierre: la A al centro de la última roseta.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "sello"
     },
     "t_nudo": {
       "x": 0,
       "y": -320,
-      "text": "12 · Nudo",
+      "text": "Material · Nudo",
       "kind": "title1",
       "maxW": 1910,
       "page": "nudo"
@@ -1044,13 +1128,13 @@
       "w": 380,
       "text": "Familia Trazo · «Se desata.»\n\nUna cuerda negra y gruesa con un nudo que se suelta al bajar. Los cruces pasan por encima y por debajo de verdad.\n\n- Portada: el nudo se va soltando a medida que bajas.\n- Problema: varias cuerdas se enredan. Solución: una sola, tirante.\n- Etapas: el rollo ordenado, las vueltas iguales, las vueltas que crecen.\n- Casos: el lazo que cierra una carpeta, y el mismo nudo muchas veces.\n- Decide: una vuelta que solo el abogado cierra.\n- Cierre: la A.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "nudo"
     },
     "t_signo": {
       "x": 0,
       "y": -320,
-      "text": "13 · Signo",
+      "text": "Material · Signo",
       "kind": "title1",
       "maxW": 1910,
       "page": "signo"
@@ -1061,13 +1145,13 @@
       "w": 380,
       "text": "Familia Trazo · «Punto y aparte.»\n\nPantalla partida: a la izquierda, sobre negro, un signo de puntuación enorme que se transforma en el siguiente; a la derecha, el texto, tranquilo.\n\n- ¶ Punto y aparte. … Papeles que no terminan. : La solución.\n- { } Ordena. 〃 Ídem, automatiza. + Crece.\n- § Los casos. · Punto final: decide el abogado. ( ) Tus datos, adentro.\n- En el sitio el signo queda fijo y cambia con la lectura. En este canvas se ve uno por sección.\n- Cierre: el signo termina siendo la A.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "signo"
     },
     "t_mesa": {
       "x": 0,
       "y": -320,
-      "text": "14 · Mesa",
+      "text": "Material · Mesa",
       "kind": "title1",
       "maxW": 1910,
       "page": "mesa"
@@ -1078,13 +1162,13 @@
       "w": 380,
       "text": "Familia Trazo · «Despejar la mesa.»\n\nUn escritorio visto de frente, en distintos momentos del día. La cubierta es la línea y todo se apoya en ella. La más cercana a Trazo por su ilustración.\n\n- Portada: mañana, pilas de papel que se tambalean, un café, unos lentes.\n- Problema: las pilas tapan la lámpara. Solución: las mismas hojas, en sus bandejas.\n- Etapas: emparejar, escribir solo, crecer con el mismo reloj.\n- Casos: una casa con su carpeta, y un estante de archivadores iguales.\n- Decide: de noche, bajo la lámpara, la firma.\n- Cierre: la mesa despejada, y la luz de la lámpara es la A.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "mesa"
     },
     "t_capas": {
       "x": 0,
       "y": -320,
-      "text": "15 · Capas",
+      "text": "Material · Capas",
       "kind": "title1",
       "maxW": 1910,
       "page": "capas"
@@ -1095,20 +1179,98 @@
       "w": 380,
       "text": "Familia Trazo · «Una cosa a la vez.»\n\nLa página es una pila de hojas: cada una sube, cubre a la anterior y deja a la vista solo su canto. Letra enorme y dibujos hechos solo con rectas.\n\n- Cada sección es una hoja; arriba se van juntando los cantos de lo ya leído.\n- Problema: rectas en cualquier dirección. Solución: las mismas, parejas.\n- Etapas: se agrupan, el grupo se repite, los grupos crecen.\n- Casos: la línea que faltaba, y muchas pilas iguales.\n- En el sitio las hojas se deslizan una sobre otra. En este canvas se ven una debajo de otra.\n- Cierre: la A, en la última hoja.",
       "size": "m",
-      "fill": "orange",
+      "fill": "gray",
       "page": "capas"
+    },
+    "t_a-la-par": {
+      "x": 0,
+      "y": -320,
+      "text": "4 · A la par",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "a-la-par"
+    },
+    "n_a-la-par": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «A la par de tu equipo.»\n\nDos líneas en toda la página. La negra es tu equipo; la bermellón, el sistema.\n\n- Portada: llegan cada una por su lado, se encuentran y bajan juntas.\n- Problema: la negra se llena de letra apurada; la bermellón sigue derecho.\n- Solución: la negra se calma y quedan paralelas.\n- Ordena: la bermellón copia el camino de la negra. Automatiza: da las vueltas por ella. Crece: sube, y la negra sigue pareja.\n- Casos: la bermellón pone la hoja que falta y repite la primera.\n- Decide: la bermellón escribe el borrador; la negra lo firma.\n- Cierre: cada una traza un lado de la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "a-la-par"
+    },
+    "t_eco": {
+      "x": 0,
+      "y": -320,
+      "text": "5 · Eco",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "eco"
+    },
+    "n_eco": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Que se repita solo.»\n\nDe noche. Una línea bermellón va adelante y las demás la siguen, igual y un poco después. Cuando dejas de bajar, el eco termina de llegar.\n\n- Problema: cada copia sale distinta. Solución: todas a la misma distancia.\n- Etapas: la onda va sola, después se repite y al final se abre.\n- Casos: la silueta de una carpeta y la de una hoja, repetidas, se vuelven volumen. En títulos, la que faltaba va en bermellón.\n- Decide: las copias se detienen y sigue una sola línea.\n- Cierre: esa línea traza la A.",
+      "size": "m",
+      "fill": "orange",
+      "page": "eco"
+    },
+    "t_angulo": {
+      "x": 0,
+      "y": -320,
+      "text": "6 · Ángulo",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "angulo"
+    },
+    "n_angulo": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Desde otro ángulo.»\n\nUn móvil de alambre que cuelga de la página, con su sombra en el muro. Cada figura es una sola línea en el espacio: de lado es un enredo y de frente se lee. El alambre tiene el mismo grosor de principio a fin; la profundidad la da la sombra.\n\n- Portada: una hoja escrita que cada tanto da la vuelta. También gira un poco cuando pasa el mouse, y vuelve a quedar de frente.\n- Problema: el enredo. Solución: ese mismo alambre, de frente, es un estante de archivadores.\n- Etapas: de una varilla cuelgan el mapa del proceso, el correo y una planta.\n- Casos: la casa y la tarjeta.\n- Decide: una pluma, y de ella sale la firma.\n- Cierre: la A cuelga de canto, como una línea más, y gira hasta quedar de frente.\n\nEl giro se calcula en la página, sin librería 3D.",
+      "size": "m",
+      "fill": "orange",
+      "page": "angulo"
+    },
+    "t_trazo-bermellon": {
+      "x": 0,
+      "y": -320,
+      "text": "2 · Trazo",
+      "kind": "title1",
+      "maxW": 1910,
+      "page": "trazo-bermellon"
+    },
+    "n_trazo-bermellon": {
+      "x": 1990,
+      "y": 0,
+      "w": 380,
+      "text": "Familia Trazo · «Del enredo, una línea.»\n\nUn solo trazo bermellón recorre la página. Empieza como un ovillo junto al titular y se desenreda al bajar. En el camino dibuja la pila de papeles, la resma ordenada, el ciclo, el perfil que sube, la casa con su carpeta, las hojas idénticas y la firma del abogado.\n\nLa línea tiene el color de la A y al final la dibuja: lo que venías siguiendo era la marca. El resto queda en negro sobre hueso, para que la línea mande.\n\nEs la tendencia del «trabajo a trazo». El 28 de diciembre se decidió que va en bermellón; la versión en negro queda como material gráfico.",
+      "size": "m",
+      "fill": "orange",
+      "page": "trazo-bermellon"
     }
   },
   "order": [
     "Main.dc.html",
     "Hilo.dc.html",
     "Hilo-movil.dc.html",
+    "TrazoBermellon.dc.html",
+    "TrazoBermellon-movil.dc.html",
+    "Cauce.dc.html",
+    "Cauce-movil.dc.html",
+    "ALaPar.dc.html",
+    "ALaPar-movil.dc.html",
+    "Eco.dc.html",
+    "Eco-movil.dc.html",
+    "Angulo.dc.html",
+    "Angulo-movil.dc.html",
+    "Trazo.dc.html",
+    "Trazo-movil.dc.html",
     "Horizonte.dc.html",
     "Horizonte-movil.dc.html",
     "Pliegue.dc.html",
     "Pliegue-movil.dc.html",
-    "Cauce.dc.html",
-    "Cauce-movil.dc.html",
     "Pluma.dc.html",
     "Pluma-movil.dc.html",
     "Renglon.dc.html",
@@ -1131,8 +1293,6 @@
     "Mesa-movil.dc.html",
     "Capas.dc.html",
     "Capas-movil.dc.html",
-    "Trazo.dc.html",
-    "Trazo-movil.dc.html",
     "Telon.dc.html",
     "Telon-movil.dc.html",
     "Prisma.dc.html",
@@ -1168,64 +1328,80 @@
       "name": "1 · Hilo"
     },
     {
-      "id": "horizonte",
-      "name": "2 · Horizonte"
-    },
-    {
-      "id": "pliegue",
-      "name": "3 · Pliegue"
+      "id": "trazo-bermellon",
+      "name": "2 · Trazo"
     },
     {
       "id": "cauce",
-      "name": "4 · Cauce"
+      "name": "3 · Cauce"
     },
     {
-      "id": "pluma",
-      "name": "5 · Pluma"
+      "id": "a-la-par",
+      "name": "4 · A la par"
     },
     {
-      "id": "renglon",
-      "name": "6 · Renglón"
+      "id": "eco",
+      "name": "5 · Eco"
     },
     {
-      "id": "cuerda",
-      "name": "7 · Cuerda"
-    },
-    {
-      "id": "relieve",
-      "name": "8 · Relieve"
-    },
-    {
-      "id": "molde",
-      "name": "9 · Molde"
-    },
-    {
-      "id": "fiel",
-      "name": "10 · Fiel"
-    },
-    {
-      "id": "sello",
-      "name": "11 · Sello"
-    },
-    {
-      "id": "nudo",
-      "name": "12 · Nudo"
-    },
-    {
-      "id": "signo",
-      "name": "13 · Signo"
-    },
-    {
-      "id": "mesa",
-      "name": "14 · Mesa"
-    },
-    {
-      "id": "capas",
-      "name": "15 · Capas"
+      "id": "angulo",
+      "name": "6 · Ángulo"
     },
     {
       "id": "trazo",
-      "name": "Origen · Trazo"
+      "name": "Material · Trazo negro"
+    },
+    {
+      "id": "horizonte",
+      "name": "Material · Horizonte"
+    },
+    {
+      "id": "pliegue",
+      "name": "Material · Pliegue"
+    },
+    {
+      "id": "pluma",
+      "name": "Material · Pluma"
+    },
+    {
+      "id": "renglon",
+      "name": "Material · Renglón"
+    },
+    {
+      "id": "cuerda",
+      "name": "Material · Cuerda"
+    },
+    {
+      "id": "relieve",
+      "name": "Material · Relieve"
+    },
+    {
+      "id": "molde",
+      "name": "Material · Molde"
+    },
+    {
+      "id": "fiel",
+      "name": "Material · Fiel"
+    },
+    {
+      "id": "sello",
+      "name": "Material · Sello"
+    },
+    {
+      "id": "nudo",
+      "name": "Material · Nudo"
+    },
+    {
+      "id": "signo",
+      "name": "Material · Signo"
+    },
+    {
+      "id": "mesa",
+      "name": "Material · Mesa"
+    },
+    {
+      "id": "capas",
+      "name": "Material · Capas"
     },
     {
       "id": "telon",
