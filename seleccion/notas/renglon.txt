@@ -1,0 +1,9 @@
+Familia Trazo · «Entre líneas.»
+
+La página entera está rayada y las líneas se abren alrededor de cada texto. Con el mouse también se separan.
+
+- Portada: los renglones se apartan y dejan ver el título.
+- Problema: tiemblan, cada uno por su lado. Solución: quedan rectos.
+- Etapas: se juntan, laten todos iguales, crecen.
+- Con el mouse, las líneas se abren a su paso.
+- Cierre: se levantan como una carpa sobre la A.

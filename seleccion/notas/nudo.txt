@@ -1,0 +1,10 @@
+Familia Trazo · «Se desata.»
+
+Una cuerda negra y gruesa con un nudo que se suelta al bajar. Los cruces pasan por encima y por debajo de verdad.
+
+- Portada: el nudo se va soltando a medida que bajas.
+- Problema: varias cuerdas se enredan. Solución: una sola, tirante.
+- Etapas: el rollo ordenado, las vueltas iguales, las vueltas que crecen.
+- Casos: el lazo que cierra una carpeta, y el mismo nudo muchas veces.
+- Decide: una vuelta que solo el abogado cierra.
+- Cierre: la A.

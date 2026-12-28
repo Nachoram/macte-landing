@@ -8,6 +8,7 @@ En línea: https://nachoram.github.io/macte-landing/
 
 O descarga el repositorio y abre `index.html` en el navegador. Desde ahí llegas a los dos visores:
 
+- `seleccion/index.html`: las 6 landings que siguen en carrera: Hilo, Trazo, Cauce, A la par, Eco y Ángulo. También están las otras 26 propuestas, que quedan como material gráfico.
 - `propuestas/visor/index.html`: las 21 propuestas, en tamaño de escritorio o de celular.
 - `inmersivas/index.html`: las 5 propuestas inmersivas (3D y WebGL).
 
@@ -17,6 +18,7 @@ Funcionan sin servidor. Con internet cargan la fuente Manrope; las inmersivas 1 
 
 | Carpeta | Qué tiene |
 |---|---|
+| [`seleccion/`](seleccion/) | Las 6 landings que siguen en carrera y, como material gráfico, las otras 26, con las reglas de marca que se acordaron en la reunión del 17 de diciembre. Su README explica la idea de cada una. |
 | [`propuestas/`](propuestas/) | Las 21 propuestas: código fuente, visor, imágenes, archivos del canvas y los scripts que dibujaron las imágenes. Su README explica cómo editarlas y volver a generarlas. |
 | [`inmersivas/`](inmersivas/) | 5 propuestas autocontenidas, un HTML cada una: Monolito, Ciudad, Tinta, Producto y Lupa. |
 | [`marca/`](marca/) | Kit de marca: logo, ícono, favicons e imágenes para redes, colores, tipografías y el manual de marca en PDF. |

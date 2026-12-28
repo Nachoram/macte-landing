@@ -1,0 +1,11 @@
+Familia Trazo · «A la par de tu equipo.»
+
+Dos líneas en toda la página. La negra es tu equipo; la bermellón, el sistema.
+
+- Portada: llegan cada una por su lado, se encuentran y bajan juntas.
+- Problema: la negra se llena de letra apurada; la bermellón sigue derecho.
+- Solución: la negra se calma y quedan paralelas.
+- Ordena: la bermellón copia el camino de la negra. Automatiza: da las vueltas por ella. Crece: sube, y la negra sigue pareja.
+- Casos: la bermellón pone la hoja que falta y repite la primera.
+- Decide: la bermellón escribe el borrador; la negra lo firma.
+- Cierre: cada una traza un lado de la A.

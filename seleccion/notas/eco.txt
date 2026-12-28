@@ -1,0 +1,9 @@
+Familia Trazo · «Que se repita solo.»
+
+De noche. Una línea bermellón va adelante y las demás la siguen, igual y un poco después. Cuando dejas de bajar, el eco termina de llegar.
+
+- Problema: cada copia sale distinta. Solución: todas a la misma distancia.
+- Etapas: la onda va sola, después se repite y al final se abre.
+- Casos: la silueta de una carpeta y la de una hoja, repetidas, se vuelven volumen. En títulos, la que faltaba va en bermellón.
+- Decide: las copias se detienen y sigue una sola línea.
+- Cierre: esa línea traza la A.

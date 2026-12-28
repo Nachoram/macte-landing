@@ -1,0 +1,10 @@
+Familia Trazo · «Una cosa a la vez.»
+
+La página es una pila de hojas: cada una sube, cubre a la anterior y deja a la vista solo su canto. Letra enorme y dibujos hechos solo con rectas.
+
+- Cada sección es una hoja; arriba se van juntando los cantos de lo ya leído.
+- Problema: rectas en cualquier dirección. Solución: las mismas, parejas.
+- Etapas: se agrupan, el grupo se repite, los grupos crecen.
+- Casos: la línea que faltaba, y muchas pilas iguales.
+- En el sitio las hojas se deslizan una sobre otra. En este canvas se ven una debajo de otra.
+- Cierre: la A, en la última hoja.
