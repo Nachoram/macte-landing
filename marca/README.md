@@ -15,12 +15,13 @@ Versión 2.1 · 29 de diciembre de 2026. El manual completo está en `Macte-manu
   - `negro`, `blanco` y `hueso`: monocromos.
   - `con-fondo`: con fondo y margen, para documentos o presentaciones.
 - `01-logo/registro`: JPG de 1600 × 1600 px, fondo blanco, para inscribir la marca: logo a color, logo en negro y la A sola.
-- `02-icono`: la A sola (transparente) y en baldosa negra o hueso para apps y perfiles en redes. 256, 512 y 1024 px.
+- `02-icono`: la A sola (transparente) y en baldosa negra o hueso para apps y perfiles en redes. 256, 512 y 1024 px. `macte-perfil-blanco-1024px.png` es la A sobre blanco para fotos de perfil redondas.
 - `03-web`: favicon (.ico, .svg y PNG), apple-touch-icon, íconos Android, `site.webmanifest` e imagen para compartir en redes (1200×630, oscura y clara). `logo-google-workspace-320x132.png` es el logo para la consola de Google.
 - `04-colores`: `colores.css` (variables CSS) y `paleta.json`.
 - `05-tipografias`: archivos TTF y licencias OFL. Para la web conviene cargarlas desde Google Fonts.
 - `06-trazos`: los ocho dibujos de línea y la A de contorno, en bermellón, bermellón claro, negro y hueso. Todo en SVG.
 - `07-recursos`: lo rescatado de las otras landings para reuniones, presentaciones y eventos. Abre `07-recursos/index.html` para ver el catálogo.
+- `08-editables`: logos e íconos en `.ai` (vectores) y `.psd` (por capas), y el manual en `.ai`. Son PDF compatibles con Illustrator; instala antes las fuentes de `05-tipografias`. `crear.mjs` los vuelve a generar desde los SVG.
   - `videos`: 31 animaciones en bucle, MP4 de 1920×1080 a 30 cuadros por segundo, sin sonido.
   - `interactivos`: las mismas piezas como página a pantalla completa. Funcionan sin internet, pero necesitan la carpeta `marca` completa.
   - `imagenes`: un cuadro de cada animación y las imágenes de Cumbre y Primera luz.
